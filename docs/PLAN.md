@@ -1,0 +1,152 @@
+# SL Kadro — oyun planı
+
+24 Aralık 2026 · taslak v1
+
+## 1. Özet
+
+Sekiz menajer (insan ya da bot) 2026-27 Süper Lig kadrolarından oyuncu seçerek kendi takımını kurar, ardından bu sekiz takım kısa bir turnuva oynar. Maçlar oynanmaz, simüle edilir; oyuncunun işi doğru kadroyu kurmak ve maç içinde birkaç taktik karar vermektir. Bir oturum 12-15 dakika sürer.
+
+Önerdiğim ana kararlar:
+
+| Konu | Öneri | Neden |
+|---|---|---|
+| Seçim (draft) biçimi | Kulüp çarkı: her turda sana bir kulüp düşer, o kulübün kadrosundan bir oyuncu alırsın | "Kadrolardan seçme" fikrinin en doğal hali; sekiz kişi aynı anda seçer, kimse sıra beklemez |
+| Turnuva | 4'erli iki grup, ardından yarı final ve final | Herkes en az 3 maç oynar; tek maçta elenip çıkma olmaz |
+| Maç | 60-90 saniyelik simülasyon, devre arasında taktik ve oyuncu değişikliği | Mobilde kısa oturum; online tarafı hafif ve hileye kapalı |
+| Teknoloji | Expo (React Native) + TypeScript, Node sunucu, Postgres | Maç motoru tek dilde yazılır, hem telefonda (bota karşı) hem sunucuda (online) çalışır |
+| Gerçek isimler | Prototipte isim var, logo ve fotoğraf yok; ticari yayından önce lisans ve hukuk görüşü | En büyük risk burada, bkz. bölüm 6 |
+
+## 2. Şu anki durum: lig ve kadrolar
+
+- 2026-27 sezonunda 18 takım var. Yeni gelenler Erzurumspor FK, Amed SK ve Çorum FK; düşenler Antalyaspor, Kayserispor ve Fatih Karagümrük.
+- Lig devre arasında. Haber kaynaklarına göre lider Galatasaray (39 puan), ardından Beşiktaş (35) ve Trabzonspor (34) geliyor; Amed dördüncü, Eyüpspor son sırada. Kaynaklar arasında bir-iki puanlık farklar var, resmi cetveli doğrulamadım.
+- Yabancı kuralı "10+4": A takım listesinde en fazla 14 yabancı, bunların en az 4'ü 2003 ve sonrası doğumlu. İlk 11'de yabancı sınırı yok.
+- 18 takımın kadrosunu Wikipedia'dan çektim: 517 oyuncu (65 kaleci, 171 defans, 161 orta saha, 120 forvet), 247'si Türk, 270'i yabancı.
+  - Okunur liste: `docs/kadrolar-2026-27.md`
+  - Veri dosyası: `data/squads-2026-27.json`
+
+Bu verinin sınırları:
+
+- Kadrolar yaz transfer dönemi sonunu yansıtıyor (takıma göre 27 Ağustos - 4 Ekim 2026). Ocak 2027 transfer dönemi dahil değil; dönem kapanınca veri yenilenmeli.
+- Wikipedia gönüllülerce düzenleniyor ve hata içerebiliyor. Örneğin Konyaspor'da Mostafa Mohamed defans, Galatasaray'da Roland Sallai defans olarak yazılmış. Mevkiler yalnızca dört geniş kategori (kaleci, defans, orta saha, forvet); sağ bek, stoper, kanat gibi ayrım yok.
+- Oyuncu gücü (rating), yaş, boy gibi alanlar yok. Bunlar ayrıca üretilmeli (bölüm 5).
+
+## 3. Oyun akışı
+
+### 3.1 Bir oturum
+
+1. **Giriş.** Mod seç: bota karşı, hızlı online eşleşme ya da arkadaşlarla özel oda (oda kodu).
+2. **Lobi.** Sekiz koltuk dolar. Online'da 30 saniyede dolmayan koltuklara bot oturur, turnuva her zaman başlar.
+3. **Diziliş seçimi.** 4-4-2, 4-3-3, 3-5-2, 4-2-3-1 gibi 5-6 hazır dizilişten biri. Diziliş, hangi mevkiden kaç oyuncu gerektiğini belirler.
+4. **Draft.** 14 tur: 11 as, 3 yedek. Her tur 20 saniye.
+5. **Kadro düzeni.** 30 saniye: ilk 11'i ve taktiği (hücum, dengeli, savunma) son kez ayarla.
+6. **Turnuva.** Grup maçları (3 maç), yarı final, final. Her tur bütün maçlar aynı anda oynanır.
+7. **Sonuç.** Kupa, sıralama, maçın oyuncusu, puan ve paylaşılabilir kadro görseli.
+
+### 3.2 Draft: kulüp çarkı
+
+- Her turda her menajere farklı bir kulüp düşer. O kulübün kadrosu açılır, menajer boş mevkilerinden birine uyan bir oyuncuyu seçer.
+- Aynı turda bir kulüp yalnızca bir menajere düştüğü için seçimler çakışmaz; sekiz kişi aynı anda seçer.
+- Bir oyuncu turnuvada yalnızca bir takımda olabilir. Kulübe senden önce gelen menajer yıldızı aldıysa sen kalanlardan seçersin.
+- Adalet: dağıtım tam rastgele değil, dengeli bir çizelgeyle yapılır. 14 turda her menajer 14 farklı kulüp görür; dört büyükler (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor) herkese birer kez düşer ve her menajer bazı kulüplere ilk, bazılarına geç gelir.
+- Süre dolarsa sistem en uygun oyuncuyu otomatik seçer. Oyuncu bağlantıyı kaybederse yerine bot devam eder, döndüğünde takımını geri alır.
+- Strateji buradan doğar: Galatasaray sana 2. turda düştüğünde forveti mi alırsın, kaleciyi mi? Sonraki kulüplerde iyi kaleci çıkacak mı?
+
+Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6 yabancı gibi), yalnızca yerliler, bütçeli mod (her oyuncunun fiyatı var), kör mod (oyuncu güçleri gizli, futbol bilgisi konuşur).
+
+### 3.3 Takım gücü
+
+- Her oyuncunun 1-99 arası bir gücü ve asıl mevkisi olur.
+- Oyuncu mevkisinin dışında oynarsa ceza alır.
+- Uyum bonusu: aynı kulüpten ya da aynı ülkeden yan yana oynayanlar küçük bonus getirir. Bu, yalnızca en yüksek güçlü oyuncuyu almak yerine kadro kurmayı ödüllendirir.
+- Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum.
+
+### 3.4 Maç
+
+- Maç altı adet 15 dakikalık dilime bölünür. Her dilimde iki takımın hat güçleri, dizilişleri ve taktikleri gol beklentisini belirler; olaylar (gol, kaçan pozisyon, kart, sakatlık) buna göre üretilir.
+- Ekranda canlı skor ve kısa anlatım akar. Devre arasında 10 saniyelik karar penceresi açılır: taktik değiştir, oyuncu değiştir.
+- Eleme maçları berabere biterse doğrudan penaltılar.
+- Aynı başlangıç değeri (seed) her zaman aynı maçı üretir. Online'da maçı sunucu oynatır, telefon yalnızca gösterir; hile yolu kapanır, tekrar izleme ve hata ayıklama kolaylaşır.
+- Hedef dengeler: maç başına ortalama 2,6-2,9 gol; güçlü takımın kazanma oranı %55-65 (sürprize yer kalmalı).
+
+### 3.5 Bota karşı ve online
+
+| | Bota karşı | Online |
+|---|---|---|
+| Rakipler | 7 bot, üç zorluk seviyesi | Gerçek oyuncular, eksik koltuklara bot |
+| İnternet | Gerekmez | Gerekir |
+| Maç motoru | Telefonda çalışır | Sunucuda çalışır |
+| Süre baskısı | İstenirse kapatılır | Her adımda sayaç |
+| Kopma | Oyun kaldığı yerden sürer | Bot devralır, oyuncu geri dönebilir |
+
+Arkadaşlarla özel oda bence en önemli online özellik: sekiz kişilik rastgele lobi doldurmak yeni bir oyunda zordur, arkadaş grubu ise kendi lobisini getirir.
+
+## 4. Teknik mimari
+
+```
+packages/engine   Saf TypeScript: draft kuralları, takım gücü, maç simülasyonu, turnuva, botlar
+packages/data     Kadro ve güç verisi, veri üretim betikleri
+apps/mobile       Expo (React Native) uygulaması: iOS, Android, test için web
+apps/server       Node + Colyseus: odalar, eşleşme, sayaçlar, yeniden bağlanma
+```
+
+- **Neden TypeScript her yerde:** maç motoru bir kez yazılır; bota karşı modda telefonda, online modda sunucuda aynı kod çalışır. İki ayrı dilde iki motor yazıp eşitlemeye çalışmak bu projedeki en pahalı hata olurdu.
+- **Neden Unity değil:** oyun kart ve liste ekranlarından oluşuyor, sahada koşan oyuncu yok. Unity gereksiz ağırlık getirir.
+- **Flutter** da arayüz için eşit derecede iyi bir seçenek; tek eksisi motoru sunucuda da çalıştırmak için Dart sunucu gerektirmesi. Flutter tecrüben varsa onu seçeriz.
+- **Sunucu:** oda başına tek süreç içi durum, WebSocket. Oyun sayaçlı ve sıra tabanlı olduğu için trafik hafif. Kalıcı veri (hesap, sıralama, maç geçmişi) Postgres'te.
+- **Kimlik:** misafir girişle başla, Apple ve Google girişi sonradan bağlanır.
+- **Veri paketi:** kadro ve güç verisi uygulamaya gömülmez, sürüm numaralı paket olarak sunucudan iner. Transfer dönemi güncellemesi mağaza onayı beklemeden yayınlanır ve isimler gerektiğinde tek yerden değiştirilebilir.
+- **Derleme:** iOS için Apple Developer hesabı (yılda 99 dolar), Android için Google Play hesabı (bir kerelik 25 dolar). iOS derlemesi Expo'nun bulut servisiyle (EAS) yapılır, Mac şart değil.
+
+## 5. Veri ve oyuncu güçleri
+
+- **Kadro kaynağı.** Prototip için eldeki Wikipedia verisi yeterli. Yayın için ücretli bir veri servisi daha doğru olur: Sportmonks'un aylık 29 avroluk giriş paketi Süper Lig kadrolarını (mevki, forma numarası, sezon istatistikleri) içeriyor. Oyunda kullanım koşullarını servisin sözleşmesinden doğrulamak gerekiyor; bunu henüz yapmadım.
+- **Güçler.** Hazır bir kaynak yok ve EA gibi oyunların değerleri kopyalanamaz. Önerim: maç istatistiklerinden (süre, gol, asist, kaleci için kurtarış) ve yaştan bir başlangıç formülü, üstüne ilk 100-150 oyuncu için elle düzeltme. Değerler tartışma yaratacak; bu aynı zamanda oyunun konuşulmasını sağlar.
+- **Ayrıntılı mevki.** Dört kategoriden sağ bek, stoper, ön libero, kanat gibi 10-11 mevkiye geçmek gerek; bu da veri servisinden ya da elle girilerek gelir.
+- **Güncelleme takvimi.** Ocak-Şubat 2027 transfer dönemi sonunda bir güncelleme, sezon sonunda 2027-28 paketi.
+
+## 6. Riskler
+
+1. **İsim ve marka hakları (en büyük risk).** Futbolcu isimlerinin ticari bir oyunda kullanımı kişilik hakkı konusudur; büyük oyunlar bunu FIFPRO'nun toplu lisansıyla çözer ve FIFPRO küçük geliştiricilerin başvurusunu da kabul ediyor. Kulüp isimleri, armalar, formalar ve "Süper Lig" adı ayrıca tescilli markalardır. Apple da üçüncü taraf içerik için hak belgesi isteyebilir. Önerim:
+   - Armayı, formayı ve oyuncu fotoğrafını hiç kullanma; kulüpleri şehir adı ve genel renklerle göster.
+   - Uygulama adında "Süper Lig" geçmesin.
+   - Prototip ve kapalı beta gerçek isimlerle ilerlesin; ticari yayından önce bir fikri mülkiyet avukatına danış ve FIFPRO ile Türkiye Profesyonel Futbolcular Derneği'ne lisans için yaz.
+   - Mimari isimleri veri paketinde tuttuğu için, lisans çıkmazsa isimler değiştirilebilir ya da kullanıcı kendi paketini yükleyebilir.
+   
+   Bu hukuki görüş değildir; Türk hukukundaki somut durumu araştırmada doğrulayamadım.
+2. **Online doluluk.** Sekiz gerçek oyuncu bulmak ilk aylarda zor olur. Bot doldurma ve özel odalar bunun için var.
+3. **Denge.** Dört büyüklerin oyuncuları ezici olursa draft tek boyutlu kalır. Dengeli dağıtım, uyum bonusu ve mevki cezası buna karşı; binlerce simüle turnuvayla ölçülecek.
+4. **Para ödülü.** Türkiye'de bahis ve şans oyunu mevzuatı sıkı; gerçek para ya da paraya çevrilebilir ödül olmamalı.
+5. **Veri doğruluğu.** Yanlış takımda görünen oyuncu güveni hızla düşürür; yayın öncesi kadrolar ikinci bir kaynakla karşılaştırılmalı.
+
+## 7. Yol haritası
+
+Süreler tek geliştirici ve benim desteğimle kaba tahmindir.
+
+| Faz | İçerik | Çıktı | Süre |
+|---|---|---|---|
+| 0. Veri | Kadro verisi (hazır), ayrıntılı mevki, güç formülü v1 | Sürümlü veri paketi | 1 hafta |
+| 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Komut satırında baştan sona oynanan turnuva | 2-3 hafta |
+| 2. Tek kişilik uygulama | Draft ekranı, saha dizilişi, maç ekranı, turnuva tablosu | TestFlight ve Android iç test sürümü, bota karşı tam oyun | 3-4 hafta |
+| 3. Online | Odalar, eşleşme, bot doldurma, özel oda, yeniden bağlanma | Sekiz kişilik online turnuva | 3-4 hafta |
+| 4. Yayın | Profil, sıralama, günlük görev, analitik, gelir modeli, mağaza hazırlığı, lisans durumu | Mağaza yayını | 2-3 hafta |
+
+Faz 1 arayüz gerektirmediği için en hızlı öğreten adım: oyunun eğlenceli olup olmadığı, draftın dengeli olup olmadığı orada görülür.
+
+Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıran tek seferlik satın alma, görsel öğeler (stadyum, rozet, kadro kartı temaları). Güç satan öğe olmamalı.
+
+## 8. Senden beklenen kararlar
+
+1. Draft biçimi: kulüp çarkı mı, yoksa klasik sırayla seçim ya da paket açma mı?
+2. Maç: simülasyon mu, yoksa elle oynanan bir maç mı düşünüyordun? (Elle oynanan maç projeyi birkaç kat büyütür.)
+3. Teknoloji: Expo ve TypeScript uygun mu, Flutter ya da başka bir tercih var mı?
+4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
+5. Kapsam: önce bota karşı sürümü mağazaya çıkarıp online'ı güncellemeyle mi ekleyelim, yoksa ikisi birlikte mi çıksın?
+
+## Kaynaklar
+
+- Takımlar ve puan durumu: [en.wikipedia.org — 2026–27 Süper Lig](https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig), [gzt.com](https://www.gzt.com/spor/super-lige-hangi-takimlar-cikti-super-lige-cikan-ve-kume-dusen-takimlar-2026-4226804), [taskoprugazetesi.com](https://www.taskoprugazetesi.com/super-lig-puan-durumu-zirvede-kim-var/16701), [milliyet.com.tr](https://www.milliyet.com.tr/galeri/super-ligde-ilk-devre-sona-erdi-iste-super-ligde-zirve-yarisi-ve-dusme-hattinda-son-durum-7726604)
+- Yabancı kuralı: [posta.com.tr](https://www.posta.com.tr/spor/tff-super-ligdeki-yabanci-kuralini-resmen-duyurdu-2995090), [sporx.com](https://www.sporx.com/tff-yabanci-oyuncu-kurali-nedir-guncel-sezonda-nasil-uygulaniyor-SXHBQ1171695SXQ)
+- Veri servisi: [sportmonks.com — fiyatlar](https://www.sportmonks.com/football-api/plans-pricing), [sportmonks.com — Süper Lig](https://sportmonks.com/football-api/super-lig-api)
+- Lisans: [fifpro.org — ticari lisans](https://www.fifpro.org/who-we-are/commercial), [fordhamiplj.org](https://fordhamiplj.org/2021/11/11/fifa-how-does-the-most-successful-sports-video-game-obtain-player-i-rights/), [freshfields.com](https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/foul-play-ibrahimovic-and-the-role-of-digital-likeness-in-sports-video-games-102gpgj)
+- Benzer draft modları: [ea.com — FC Mobile Drafts](https://www.ea.com/sports/news/drafts-deep-dive), [ea.com — Madden Draft Champions](https://www.ea.com/en-us/news/madden-nfl-25-draft-champions)

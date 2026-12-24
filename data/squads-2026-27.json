@@ -1,0 +1,3807 @@
+{
+ "season": "2026-27",
+ "league": "Süper Lig",
+ "source": "English Wikipedia club articles (text CC BY-SA 4.0), retrieved 2026-12-24. Community-edited; verify before release.",
+ "notes": "Draft dataset. Squads reflect the end of the summer 2026 window (dates per team in squadAsOf); the January 2027 window is not included. pos is the broad Wikipedia category (GK/DF/MF/FW) and nat is the sporting nationality shown there. No ratings yet.",
+ "teams": [
+  {
+   "id": "alanyaspor",
+   "name": "Alanyaspor",
+   "city": "Alanya",
+   "coach": "Uğur Uçar",
+   "wikipedia": "Alanyaspor",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "alanyaspor-mahmut-can-kara",
+     "no": 1,
+     "name": "Mahmut Can Kara",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-nuno-lima",
+     "no": 3,
+     "name": "Nuno Lima",
+     "pos": "DF",
+     "nat": "POR"
+    },
+    {
+     "id": "alanyaspor-bedirhan-ozyurt",
+     "no": 4,
+     "name": "Bedirhan Özyurt",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-fidan-aliti",
+     "no": 5,
+     "name": "Fidan Aliti",
+     "pos": "DF",
+     "nat": "KOS"
+    },
+    {
+     "id": "alanyaspor-ibrahim-kaya",
+     "no": 7,
+     "name": "İbrahim Kaya",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-enes-keskin",
+     "no": 8,
+     "name": "Enes Keskin",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-omar-ben-ali",
+     "no": 9,
+     "name": "Omar Ben Ali",
+     "pos": "FW",
+     "nat": "TUN"
+    },
+    {
+     "id": "alanyaspor-ianis-hagi",
+     "no": 10,
+     "name": "Ianis Hagi",
+     "pos": "MF",
+     "nat": "ROU"
+    },
+    {
+     "id": "alanyaspor-ruan",
+     "no": 11,
+     "name": "Ruan",
+     "pos": "MF",
+     "nat": "BRA"
+    },
+    {
+     "id": "alanyaspor-meschak-elia",
+     "no": 12,
+     "name": "Meschak Elia",
+     "pos": "FW",
+     "nat": "COD"
+    },
+    {
+     "id": "alanyaspor-emre-demir",
+     "no": 14,
+     "name": "Emre Demir",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-hwang-ui-jo",
+     "no": 16,
+     "name": "Hwang Ui-jo",
+     "pos": "FW",
+     "nat": "KOR"
+    },
+    {
+     "id": "alanyaspor-arda-usluoglu",
+     "no": 17,
+     "name": "Arda Usluoğlu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-ivan-cedric",
+     "no": 19,
+     "name": "Iván Cédric",
+     "pos": "FW",
+     "nat": "CMR"
+    },
+    {
+     "id": "alanyaspor-fatih-aksoy",
+     "no": 20,
+     "name": "Fatih Aksoy",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-paolo-fernandes",
+     "no": 22,
+     "name": "Paolo Fernandes",
+     "pos": "FW",
+     "nat": "ESP"
+    },
+    {
+     "id": "alanyaspor-mert-bayram",
+     "no": 23,
+     "name": "Mert Bayram",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-izzet-celik",
+     "no": 26,
+     "name": "İzzet Çelik",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-sahin-dik",
+     "no": 28,
+     "name": "Şahin Dik",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-arouna-soro",
+     "no": 32,
+     "name": "Arouna Soro",
+     "pos": "MF",
+     "nat": "CIV"
+    },
+    {
+     "id": "alanyaspor-gaius-makouta",
+     "no": 42,
+     "name": "Gaius Makouta",
+     "pos": "MF",
+     "nat": "CGO"
+    },
+    {
+     "id": "alanyaspor-bilal-demirag",
+     "no": 44,
+     "name": "Bilal Demirağ",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-paulo-victor",
+     "no": 48,
+     "name": "Paulo Victor",
+     "pos": "GK",
+     "nat": "BRA"
+    },
+    {
+     "id": "alanyaspor-baran-ali-gezek",
+     "no": 55,
+     "name": "Baran Ali Gezek",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-maestro",
+     "no": 58,
+     "name": "Maestro",
+     "pos": "MF",
+     "nat": "ANG"
+    },
+    {
+     "id": "alanyaspor-yusuf-ozdemir",
+     "no": 88,
+     "name": "Yusuf Özdemir",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "alanyaspor-florent-hadergjonaj",
+     "no": 94,
+     "name": "Florent Hadergjonaj",
+     "pos": "DF",
+     "nat": "KOS"
+    }
+   ]
+  },
+  {
+   "id": "amed",
+   "name": "Amed SK",
+   "city": "Diyarbakır",
+   "coach": "Besnik Hasi",
+   "wikipedia": "Amed S.F.K.",
+   "squadAsOf": "27 August 2026",
+   "players": [
+    {
+     "id": "amed-mirac-acer",
+     "no": 3,
+     "name": "Miraç Acer",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-david-bates",
+     "no": 4,
+     "name": "David Bates",
+     "pos": "DF",
+     "nat": "SCO"
+    },
+    {
+     "id": "amed-lumbardh-dellova",
+     "no": 5,
+     "name": "Lumbardh Dellova",
+     "pos": "DF",
+     "nat": "KOS"
+    },
+    {
+     "id": "amed-cem-ustundag",
+     "no": 6,
+     "name": "Cem Üstündağ",
+     "pos": "MF",
+     "nat": "AUT"
+    },
+    {
+     "id": "amed-ermal-krasniqi",
+     "no": 7,
+     "name": "Ermal Krasniqi",
+     "pos": "MF",
+     "nat": "KOS"
+    },
+    {
+     "id": "amed-furkan-soyalp",
+     "no": 8,
+     "name": "Furkan Soyalp",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-samuel-ballet",
+     "no": 10,
+     "name": "Samuel Ballet",
+     "pos": "FW",
+     "nat": "SUI"
+    },
+    {
+     "id": "amed-yira-sor",
+     "no": 11,
+     "name": "Yira Sor",
+     "pos": "FW",
+     "nat": "NGA"
+    },
+    {
+     "id": "amed-umut-meras",
+     "no": 17,
+     "name": "Umut Meraş",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-gokhan-gul",
+     "no": 18,
+     "name": "Gökhan Gül",
+     "pos": "MF",
+     "nat": "GER"
+    },
+    {
+     "id": "amed-muhammed-yildirim",
+     "no": 19,
+     "name": "Muhammed Yıldırım",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-mehmet-yesil",
+     "no": 21,
+     "name": "Mehmet Yeşil",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-rayan-raveloson",
+     "no": 22,
+     "name": "Rayan Raveloson",
+     "pos": "MF",
+     "nat": "MAD"
+    },
+    {
+     "id": "amed-burak-bozan",
+     "no": 27,
+     "name": "Burak Bozan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-amadou-cisse",
+     "no": 33,
+     "name": "Amadou Cissé",
+     "pos": "DF",
+     "nat": "GUI"
+    },
+    {
+     "id": "amed-alban-lafont",
+     "no": 40,
+     "name": "Alban Lafont",
+     "pos": "GK",
+     "nat": "CIV"
+    },
+    {
+     "id": "amed-mbaye-diagne",
+     "no": 45,
+     "name": "Mbaye Diagne",
+     "pos": "FW",
+     "nat": "SEN"
+    },
+    {
+     "id": "amed-kahraman-demirtas",
+     "no": 47,
+     "name": "Kahraman Demirtaş",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-mohamed-khalil",
+     "no": 74,
+     "name": "Mohamed Khalil",
+     "pos": "FW",
+     "nat": "SYR"
+    },
+    {
+     "id": "amed-dilhan-demir",
+     "no": 77,
+     "name": "Dilhan Demir",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-ali-turap-bulbul",
+     "no": 81,
+     "name": "Ali Turap Bülbül",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-dia-saba",
+     "no": 91,
+     "name": "Dia Saba",
+     "pos": "MF",
+     "nat": "ISR"
+    },
+    {
+     "id": "amed-rayan-lutin",
+     "no": 93,
+     "name": "Rayan Lutin",
+     "pos": "MF",
+     "nat": "COM"
+    },
+    {
+     "id": "amed-berk-kizildemir",
+     "no": 97,
+     "name": "Berk Kızıldemir",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-gift-orban",
+     "no": 99,
+     "name": "Gift Orban",
+     "pos": "FW",
+     "nat": "NGA"
+    },
+    {
+     "id": "amed-veysel-sapan",
+     "no": null,
+     "name": "Veysel Sapan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "amed-berat-percin",
+     "no": null,
+     "name": "Berat Perçin",
+     "pos": "DF",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "basaksehir",
+   "name": "Başakşehir",
+   "city": "İstanbul",
+   "coach": "Nuri Şahin",
+   "wikipedia": "İstanbul Başakşehir F.K.",
+   "squadAsOf": "3 September 2026",
+   "players": [
+    {
+     "id": "basaksehir-volkan-babacan",
+     "no": 1,
+     "name": "Volkan Babacan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-jerome-opoku",
+     "no": 3,
+     "name": "Jerome Opoku",
+     "pos": "DF",
+     "nat": "GHA"
+    },
+    {
+     "id": "basaksehir-onur-ergun",
+     "no": 4,
+     "name": "Onur Ergün",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-onur-bulut",
+     "no": 6,
+     "name": "Onur Bulut",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-yusuf-sari",
+     "no": 7,
+     "name": "Yusuf Sarı",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-olivier-kemen",
+     "no": 8,
+     "name": "Olivier Kemen",
+     "pos": "MF",
+     "nat": "CMR"
+    },
+    {
+     "id": "basaksehir-davie-selke",
+     "no": 9,
+     "name": "Davie Selke",
+     "pos": "FW",
+     "nat": "GER"
+    },
+    {
+     "id": "basaksehir-edin-visca",
+     "no": 10,
+     "name": "Edin Višća",
+     "pos": "MF",
+     "nat": "BIH"
+    },
+    {
+     "id": "basaksehir-abbosbek-fayzullaev",
+     "no": 11,
+     "name": "Abbosbek Fayzullaev",
+     "pos": "MF",
+     "nat": "UZB"
+    },
+    {
+     "id": "basaksehir-eldor-shomurodov",
+     "no": 14,
+     "name": "Eldor Shomurodov",
+     "pos": "FW",
+     "nat": "UZB"
+    },
+    {
+     "id": "basaksehir-hamza-gureler",
+     "no": 15,
+     "name": "Hamza Güreler",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-muhammed-sengezer",
+     "no": 16,
+     "name": "Muhammed Şengezer",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-umut-bozok",
+     "no": 17,
+     "name": "Umut Bozok",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-jakub-kaluzinski",
+     "no": 18,
+     "name": "Jakub Kałuziński",
+     "pos": "MF",
+     "nat": "POL"
+    },
+    {
+     "id": "basaksehir-berkay-ozcan",
+     "no": 19,
+     "name": "Berkay Özcan",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-umut-gunes",
+     "no": 20,
+     "name": "Umut Güneş",
+     "pos": "MF",
+     "nat": "GER"
+    },
+    {
+     "id": "basaksehir-christopher-operi",
+     "no": 21,
+     "name": "Christopher Opéri",
+     "pos": "DF",
+     "nat": "CIV"
+    },
+    {
+     "id": "basaksehir-emin-bayram",
+     "no": 23,
+     "name": "Emin Bayram",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-ousseynou-ba",
+     "no": 27,
+     "name": "Ousseynou Ba",
+     "pos": "DF",
+     "nat": "SEN"
+    },
+    {
+     "id": "basaksehir-michal-karbownik",
+     "no": 33,
+     "name": "Michał Karbownik",
+     "pos": "DF",
+     "nat": "POL"
+    },
+    {
+     "id": "basaksehir-saba-kharebashvili",
+     "no": 38,
+     "name": "Saba Kharebashvili",
+     "pos": "DF",
+     "nat": "GEO"
+    },
+    {
+     "id": "basaksehir-omer-ali-sahiner",
+     "no": 42,
+     "name": "Ömer Ali Şahiner",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-andreas-skov-olsen",
+     "no": 70,
+     "name": "Andreas Skov Olsen",
+     "pos": "FW",
+     "nat": "DEN"
+    },
+    {
+     "id": "basaksehir-ivan-brnic",
+     "no": 77,
+     "name": "Ivan Brnić",
+     "pos": "FW",
+     "nat": "CRO"
+    },
+    {
+     "id": "basaksehir-ege-ozturk",
+     "no": 80,
+     "name": "Ege Öztürk",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-bertug-yildirim",
+     "no": 91,
+     "name": "Bertuğ Yıldırım",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-deniz-dilmen",
+     "no": 98,
+     "name": "Deniz Dilmen",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-luca-stancic",
+     "no": null,
+     "name": "Luca Stančić",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-efe-arda-koyuncu",
+     "no": null,
+     "name": "Efe Arda Koyuncu",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "basaksehir-batuhan-celik",
+     "no": null,
+     "name": "Batuhan Çelik",
+     "pos": "FW",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "besiktas",
+   "name": "Beşiktaş",
+   "city": "İstanbul",
+   "coach": "Vincenzo Italiano",
+   "wikipedia": "Beşiktaş J.K.",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "besiktas-alexander-nubel",
+     "no": 1,
+     "name": "Alexander Nübel",
+     "pos": "GK",
+     "nat": "GER"
+    },
+    {
+     "id": "besiktas-wilfred-ndidi",
+     "no": 4,
+     "name": "Wilfred Ndidi",
+     "pos": "MF",
+     "nat": "NGA"
+    },
+    {
+     "id": "besiktas-salih-ozcan",
+     "no": 6,
+     "name": "Salih Özcan",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-milot-rashica",
+     "no": 7,
+     "name": "Milot Rashica",
+     "pos": "FW",
+     "nat": "KOS"
+    },
+    {
+     "id": "besiktas-kartal-yilmaz",
+     "no": 8,
+     "name": "Kartal Yılmaz",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-oh-hyeon-gyu",
+     "no": 9,
+     "name": "Oh Hyeon-gyu",
+     "pos": "FW",
+     "nat": "KOR"
+    },
+    {
+     "id": "besiktas-orkun-kokcu",
+     "no": 10,
+     "name": "Orkun Kökçü",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-kassoum-ouattara",
+     "no": 11,
+     "name": "Kassoum Ouattara",
+     "pos": "DF",
+     "nat": "CIV"
+    },
+    {
+     "id": "besiktas-emmanuel-agbadou",
+     "no": 12,
+     "name": "Emmanuel Agbadou",
+     "pos": "DF",
+     "nat": "CIV"
+    },
+    {
+     "id": "besiktas-junior-olaitan",
+     "no": 15,
+     "name": "Junior Olaitan",
+     "pos": "MF",
+     "nat": "BEN"
+    },
+    {
+     "id": "besiktas-ernest-poku",
+     "no": 17,
+     "name": "Ernest Poku",
+     "pos": "FW",
+     "nat": "NED"
+    },
+    {
+     "id": "besiktas-vaclav-cerny",
+     "no": 18,
+     "name": "Václav Černý",
+     "pos": "MF",
+     "nat": "CZE"
+    },
+    {
+     "id": "besiktas-leandro-trossard",
+     "no": 19,
+     "name": "Leandro Trossard",
+     "pos": "MF",
+     "nat": "BEL"
+    },
+    {
+     "id": "besiktas-fabio-miretti",
+     "no": 21,
+     "name": "Fabio Miretti",
+     "pos": "MF",
+     "nat": "ITA"
+    },
+    {
+     "id": "besiktas-taylan-bulut",
+     "no": 22,
+     "name": "Taylan Bulut",
+     "pos": "DF",
+     "nat": "GER"
+    },
+    {
+     "id": "besiktas-mustafa-hekimoglu",
+     "no": 23,
+     "name": "Mustafa Hekimoğlu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-dusan-vlahovic",
+     "no": 28,
+     "name": "Dušan Vlahović",
+     "pos": "FW",
+     "nat": "SRB"
+    },
+    {
+     "id": "besiktas-ilhan-fakili",
+     "no": 29,
+     "name": "İlhan Fakılı",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-ridvan-yilmaz",
+     "no": 33,
+     "name": "Rıdvan Yılmaz",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-tiago-djalo",
+     "no": 35,
+     "name": "Tiago Djaló",
+     "pos": "DF",
+     "nat": "POR"
+    },
+    {
+     "id": "besiktas-umit-akdag",
+     "no": 50,
+     "name": "Ümit Akdağ",
+     "pos": "DF",
+     "nat": "ROU"
+    },
+    {
+     "id": "besiktas-emirhan-topcu",
+     "no": 53,
+     "name": "Emirhan Topçu",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-yasin-ozcan",
+     "no": 58,
+     "name": "Yasin Özcan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-amir-murillo",
+     "no": 62,
+     "name": "Amir Murillo",
+     "pos": "DF",
+     "nat": "PAN"
+    },
+    {
+     "id": "besiktas-azem-yortac",
+     "no": 63,
+     "name": "Azem Yortaç",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-ozan-sevim",
+     "no": 66,
+     "name": "Ozan Sevim",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-sami-bircan",
+     "no": 70,
+     "name": "Sami Bircan",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-can-keles",
+     "no": 77,
+     "name": "Can Keleş",
+     "pos": "FW",
+     "nat": "AUT"
+    },
+    {
+     "id": "besiktas-dogan-alemdar",
+     "no": 80,
+     "name": "Doğan Alemdar",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-semih-kilicsoy",
+     "no": 90,
+     "name": "Semih Kılıçsoy",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "besiktas-emir-yasar",
+     "no": 96,
+     "name": "Emir Yaşar",
+     "pos": "GK",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "corum",
+   "name": "Çorum FK",
+   "city": "Çorum",
+   "coach": "Burak Yılmaz",
+   "wikipedia": "Çorum F.K.",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "corum-marcos-felipe",
+     "no": 1,
+     "name": "Marcos Felipe",
+     "pos": "GK",
+     "nat": "BRA"
+    },
+    {
+     "id": "corum-caglar-soyuncu",
+     "no": 2,
+     "name": "Çağlar Söyüncü",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-berat-ozdemir",
+     "no": 3,
+     "name": "Berat Özdemir",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-serdar-saatci",
+     "no": 4,
+     "name": "Serdar Saatçı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-alexandre-penetra",
+     "no": 5,
+     "name": "Alexandre Penetra",
+     "pos": "DF",
+     "nat": "POR"
+    },
+    {
+     "id": "corum-hrvoje-smolcic",
+     "no": 6,
+     "name": "Hrvoje Smolčić",
+     "pos": "DF",
+     "nat": "CRO"
+    },
+    {
+     "id": "corum-cengiz-under",
+     "no": 7,
+     "name": "Cengiz Ünder",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-markus-karlsbakk",
+     "no": 8,
+     "name": "Markus Karlsbakk",
+     "pos": "MF",
+     "nat": "NOR"
+    },
+    {
+     "id": "corum-mame-thiam",
+     "no": 9,
+     "name": "Mame Thiam",
+     "pos": "FW",
+     "nat": "SEN"
+    },
+    {
+     "id": "corum-mohamed-diomande",
+     "no": 10,
+     "name": "Mohamed Diomande",
+     "pos": "MF",
+     "nat": "CIV"
+    },
+    {
+     "id": "corum-gokhan-sazdagi",
+     "no": 11,
+     "name": "Gökhan Sazdağı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-youssoufa-moukoko",
+     "no": 14,
+     "name": "Youssoufa Moukoko",
+     "pos": "FW",
+     "nat": "GER"
+    },
+    {
+     "id": "corum-arda-sengul",
+     "no": 15,
+     "name": "Arda Şengül",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-fredy",
+     "no": 16,
+     "name": "Fredy",
+     "pos": "MF",
+     "nat": "ANG"
+    },
+    {
+     "id": "corum-emircan-gurluk",
+     "no": 17,
+     "name": "Emircan Gürlük",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-erhan-erenturk",
+     "no": 18,
+     "name": "Erhan Erentürk",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-jesus-ramirez",
+     "no": 19,
+     "name": "Jesús Ramírez",
+     "pos": "FW",
+     "nat": "VEN"
+    },
+    {
+     "id": "corum-ylber-ramadani",
+     "no": 20,
+     "name": "Ylber Ramadani",
+     "pos": "MF",
+     "nat": "ALB"
+    },
+    {
+     "id": "corum-goktan-gurpuz",
+     "no": 21,
+     "name": "Göktan Gürpüz",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-huseyin-bulut",
+     "no": 22,
+     "name": "Hüseyin Bulut",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-hasanege-akdogan",
+     "no": 23,
+     "name": "Hasanege Akdoğan",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-andrei-borza",
+     "no": 24,
+     "name": "Andrei Borza",
+     "pos": "DF",
+     "nat": "ROU"
+    },
+    {
+     "id": "corum-ermin-mahmic",
+     "no": 26,
+     "name": "Ermin Mahmić",
+     "pos": "MF",
+     "nat": "BIH"
+    },
+    {
+     "id": "corum-ahmed-ildiz",
+     "no": 30,
+     "name": "Ahmed Ildız",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-furkan-cetinkaya",
+     "no": 45,
+     "name": "Furkan Çetinkaya",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-arif-simsir",
+     "no": 54,
+     "name": "Arif Şimşir",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-cemali-sertel",
+     "no": 88,
+     "name": "Cemali Sertel",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "corum-alexandros-kyziridis",
+     "no": 89,
+     "name": "Alexandros Kyziridis",
+     "pos": "FW",
+     "nat": "GRE"
+    },
+    {
+     "id": "corum-atakan-akkaynak",
+     "no": null,
+     "name": "Atakan Akkaynak",
+     "pos": "MF",
+     "nat": "GER"
+    }
+   ]
+  },
+  {
+   "id": "erzurumspor",
+   "name": "Erzurumspor FK",
+   "city": "Erzurum",
+   "coach": "Serkan Özbalta",
+   "wikipedia": "Erzurumspor F.K.",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "erzurumspor-ertugrul-taskiran",
+     "no": 1,
+     "name": "Ertuğrul Taşkıran",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-festy-ebosele",
+     "no": 2,
+     "name": "Festy Ebosele",
+     "pos": "DF",
+     "nat": "IRL"
+    },
+    {
+     "id": "erzurumspor-yakup-kirtay",
+     "no": 3,
+     "name": "Yakup Kırtay",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-amar-gerxhaliu",
+     "no": 4,
+     "name": "Amar Gërxhaliu",
+     "pos": "DF",
+     "nat": "KOS"
+    },
+    {
+     "id": "erzurumspor-brandon-baiye",
+     "no": 6,
+     "name": "Brandon Baiye",
+     "pos": "MF",
+     "nat": "BEL"
+    },
+    {
+     "id": "erzurumspor-sefa-akgun",
+     "no": 8,
+     "name": "Sefa Akgün",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-gyrano-kerk",
+     "no": 9,
+     "name": "Gyrano Kerk",
+     "pos": "FW",
+     "nat": "SUR"
+    },
+    {
+     "id": "erzurumspor-eren-tozlu",
+     "no": 10,
+     "name": "Eren Tozlu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-guram-giorbelidze",
+     "no": 15,
+     "name": "Guram Giorbelidze",
+     "pos": "DF",
+     "nat": "GEO"
+    },
+    {
+     "id": "erzurumspor-erkan-anapa",
+     "no": 17,
+     "name": "Erkan Anapa",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-nihad-mujakic",
+     "no": 18,
+     "name": "Nihad Mujakić",
+     "pos": "DF",
+     "nat": "BIH"
+    },
+    {
+     "id": "erzurumspor-ibrahim-diabate",
+     "no": 19,
+     "name": "Ibrahim Diabate",
+     "pos": "FW",
+     "nat": "CIV"
+    },
+    {
+     "id": "erzurumspor-miguel-cardoso",
+     "no": 20,
+     "name": "Miguel Cardoso",
+     "pos": "FW",
+     "nat": "POR"
+    },
+    {
+     "id": "erzurumspor-emirhan-acar",
+     "no": 21,
+     "name": "Emirhan Acar",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-mustafa-yumlu",
+     "no": 22,
+     "name": "Mustafa Yumlu",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-cengizhan-bayrak",
+     "no": 23,
+     "name": "Cengizhan Bayrak",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-omer-arda-kara",
+     "no": 25,
+     "name": "Ömer Arda Kara",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-matija-orbanic",
+     "no": 31,
+     "name": "Matija Orbanić",
+     "pos": "GK",
+     "nat": "CRO"
+    },
+    {
+     "id": "erzurumspor-elisha-owusu",
+     "no": 42,
+     "name": "Elisha Owusu",
+     "pos": "MF",
+     "nat": "GHA"
+    },
+    {
+     "id": "erzurumspor-orhan-ovacikli",
+     "no": 53,
+     "name": "Orhan Ovacıklı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-martin-rodriguez",
+     "no": 65,
+     "name": "Martín Rodríguez",
+     "pos": "FW",
+     "nat": "CHI"
+    },
+    {
+     "id": "erzurumspor-lawrence-agyekum",
+     "no": 77,
+     "name": "Lawrence Agyekum",
+     "pos": "MF",
+     "nat": "GHA"
+    },
+    {
+     "id": "erzurumspor-nariman-akhundzade",
+     "no": 90,
+     "name": "Nariman Akhundzade",
+     "pos": "FW",
+     "nat": "AZE"
+    },
+    {
+     "id": "erzurumspor-mustafa-fettahoglu",
+     "no": 99,
+     "name": "Mustafa Fettahoğlu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-serefhan-saglik",
+     "no": null,
+     "name": "Şerefhan Sağlık",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-emre-erdem",
+     "no": null,
+     "name": "Emre Erdem",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "erzurumspor-taha-rencber",
+     "no": null,
+     "name": "Taha Rençber",
+     "pos": "DF",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "eyupspor",
+   "name": "Eyüpspor",
+   "city": "İstanbul",
+   "coach": "Mustafa Dalcı",
+   "wikipedia": "Eyüpspor",
+   "squadAsOf": "27 August 2026",
+   "players": [
+    {
+     "id": "eyupspor-emre-bilgin",
+     "no": 1,
+     "name": "Emre Bilgin",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-arda-yavuz",
+     "no": 3,
+     "name": "Arda Yavuz",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-anil-yasar",
+     "no": 4,
+     "name": "Anıl Yaşar",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-jawad-el-yamiq",
+     "no": 5,
+     "name": "Jawad El Yamiq",
+     "pos": "DF",
+     "nat": "MAR"
+    },
+    {
+     "id": "eyupspor-talha-ulvan",
+     "no": 7,
+     "name": "Talha Ülvan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-david-costa",
+     "no": 8,
+     "name": "David Costa",
+     "pos": "MF",
+     "nat": "CPV"
+    },
+    {
+     "id": "eyupspor-yusuf-barasi",
+     "no": 9,
+     "name": "Yusuf Barası",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-abdelhamid-sabiri",
+     "no": 10,
+     "name": "Abdelhamid Sabiri",
+     "pos": "MF",
+     "nat": "MAR"
+    },
+    {
+     "id": "eyupspor-lenny-pintor",
+     "no": 11,
+     "name": "Lenny Pintor",
+     "pos": "FW",
+     "nat": "FRA"
+    },
+    {
+     "id": "eyupspor-charles-andre-raux-yao",
+     "no": 15,
+     "name": "Charles-André Raux-Yao",
+     "pos": "MF",
+     "nat": "FRA"
+    },
+    {
+     "id": "eyupspor-hamza-akman",
+     "no": 18,
+     "name": "Hamza Akman",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-simone-giordano",
+     "no": 21,
+     "name": "Simone Giordano",
+     "pos": "DF",
+     "nat": "ITA"
+    },
+    {
+     "id": "eyupspor-abdou-khadre-sy",
+     "no": 25,
+     "name": "Abdou Khadre Sy",
+     "pos": "FW",
+     "nat": "SEN"
+    },
+    {
+     "id": "eyupspor-yigit-demir",
+     "no": 27,
+     "name": "Yiğit Demir",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-taskin-ilter",
+     "no": 28,
+     "name": "Taşkın İlter",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-ahmed-abdullahi",
+     "no": 29,
+     "name": "Ahmed Abdullahi",
+     "pos": "FW",
+     "nat": "NGA"
+    },
+    {
+     "id": "eyupspor-horatiu-moldovan",
+     "no": 31,
+     "name": "Horațiu Moldovan",
+     "pos": "GK",
+     "nat": "ROU"
+    },
+    {
+     "id": "eyupspor-zak-jules",
+     "no": 33,
+     "name": "Zak Jules",
+     "pos": "DF",
+     "nat": "SCO"
+    },
+    {
+     "id": "eyupspor-berhan-satli",
+     "no": 42,
+     "name": "Berhan Şatlı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-omer-ceyhan",
+     "no": 44,
+     "name": "Ömer Ceyhan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-musa-eren-karakas",
+     "no": 53,
+     "name": "Musa Eren Karakaş",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-mete-demir",
+     "no": 70,
+     "name": "Mete Demir",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-konrad-michalak",
+     "no": 77,
+     "name": "Konrad Michalak",
+     "pos": "MF",
+     "nat": "POL"
+    },
+    {
+     "id": "eyupspor-christ-sadia",
+     "no": 84,
+     "name": "Christ Sadia",
+     "pos": "FW",
+     "nat": "CIV"
+    },
+    {
+     "id": "eyupspor-chandrel-massanga",
+     "no": 88,
+     "name": "Chandrel Massanga",
+     "pos": "MF",
+     "nat": "CGO"
+    },
+    {
+     "id": "eyupspor-bilal-boutobba",
+     "no": 98,
+     "name": "Bilal Boutobba",
+     "pos": "FW",
+     "nat": "FRA"
+    },
+    {
+     "id": "eyupspor-umut-keseci",
+     "no": 99,
+     "name": "Umut Keseci",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "eyupspor-diabel-ndoye",
+     "no": null,
+     "name": "Diabel Ndoye",
+     "pos": "DF",
+     "nat": "SEN"
+    }
+   ]
+  },
+  {
+   "id": "fenerbahce",
+   "name": "Fenerbahçe",
+   "city": "İstanbul",
+   "coach": "Emre Belözoğlu",
+   "wikipedia": "Fenerbahçe S.K. (football)",
+   "squadAsOf": "10 September 2026",
+   "players": [
+    {
+     "id": "fenerbahce-archie-brown",
+     "no": 3,
+     "name": "Archie Brown",
+     "pos": "DF",
+     "nat": "ENG"
+    },
+    {
+     "id": "fenerbahce-ismail-yuksek",
+     "no": 5,
+     "name": "İsmail Yüksek",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-matteo-guendouzi",
+     "no": 6,
+     "name": "Mattéo Guendouzi",
+     "pos": "MF",
+     "nat": "FRA"
+    },
+    {
+     "id": "fenerbahce-kerem-akturkoglu",
+     "no": 7,
+     "name": "Kerem Aktürkoğlu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-mert-hakan-yandas",
+     "no": 8,
+     "name": "Mert Hakan Yandaş",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-romelu-lukaku",
+     "no": 9,
+     "name": "Romelu Lukaku",
+     "pos": "FW",
+     "nat": "BEL"
+    },
+    {
+     "id": "fenerbahce-marco-asensio",
+     "no": 10,
+     "name": "Marco Asensio",
+     "pos": "MF",
+     "nat": "ESP"
+    },
+    {
+     "id": "fenerbahce-mason-greenwood",
+     "no": 11,
+     "name": "Mason Greenwood",
+     "pos": "FW",
+     "nat": "ENG"
+    },
+    {
+     "id": "fenerbahce-tarik-cetin",
+     "no": 13,
+     "name": "Tarık Çetin",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-yigit-demir",
+     "no": 14,
+     "name": "Yiğit Demir",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-nathan-ake",
+     "no": 15,
+     "name": "Nathan Aké",
+     "pos": "DF",
+     "nat": "NED"
+    },
+    {
+     "id": "fenerbahce-irfan-kahveci",
+     "no": 17,
+     "name": "İrfan Kahveci",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-mert-muldur",
+     "no": 18,
+     "name": "Mert Müldür",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-vedat-muriqi",
+     "no": 19,
+     "name": "Vedat Muriqi",
+     "pos": "FW",
+     "nat": "KOS"
+    },
+    {
+     "id": "fenerbahce-kojo-peprah-oppong",
+     "no": 21,
+     "name": "Kojo Peprah Oppong",
+     "pos": "DF",
+     "nat": "GHA"
+    },
+    {
+     "id": "fenerbahce-levent-mercan",
+     "no": 22,
+     "name": "Levent Mercan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-jayden-oosterwolde",
+     "no": 24,
+     "name": "Jayden Oosterwolde",
+     "pos": "DF",
+     "nat": "NED"
+    },
+    {
+     "id": "fenerbahce-nelson-semedo",
+     "no": 27,
+     "name": "Nélson Semedo",
+     "pos": "DF",
+     "nat": "POR"
+    },
+    {
+     "id": "fenerbahce-bartug-elmaz",
+     "no": 28,
+     "name": "Bartuğ Elmaz",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-amara-diouf",
+     "no": 30,
+     "name": "Amara Diouf",
+     "pos": "FW",
+     "nat": "SEN"
+    },
+    {
+     "id": "fenerbahce-ederson",
+     "no": 31,
+     "name": "Ederson",
+     "pos": "GK",
+     "nat": "BRA"
+    },
+    {
+     "id": "fenerbahce-mert-gunok",
+     "no": 34,
+     "name": "Mert Günok",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-milan-skriniar",
+     "no": 37,
+     "name": "Milan Škriniar",
+     "pos": "DF",
+     "nat": "SVK"
+    },
+    {
+     "id": "fenerbahce-dorgeles-nene",
+     "no": 45,
+     "name": "Dorgeles Nene",
+     "pos": "FW",
+     "nat": "MLI"
+    },
+    {
+     "id": "fenerbahce-oguz-aydin",
+     "no": 70,
+     "name": "Oğuz Aydın",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "fenerbahce-ognjen-mimovic",
+     "no": 77,
+     "name": "Ognjen Mimović",
+     "pos": "DF",
+     "nat": "SRB"
+    },
+    {
+     "id": "fenerbahce-n-golo-kante",
+     "no": 91,
+     "name": "N'Golo Kanté",
+     "pos": "MF",
+     "nat": "FRA"
+    }
+   ]
+  },
+  {
+   "id": "galatasaray",
+   "name": "Galatasaray",
+   "city": "İstanbul",
+   "coach": "Okan Buruk",
+   "wikipedia": "Galatasaray S.K. (football)",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "galatasaray-ugurcan-cakir",
+     "no": 1,
+     "name": "Uğurcan Çakır",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-chadaille-bitshiabu",
+     "no": 3,
+     "name": "Chadaille Bitshiabu",
+     "pos": "DF",
+     "nat": "FRA"
+    },
+    {
+     "id": "galatasaray-ismail-jakobs",
+     "no": 4,
+     "name": "Ismail Jakobs",
+     "pos": "DF",
+     "nat": "SEN"
+    },
+    {
+     "id": "galatasaray-eyup-aydin",
+     "no": 5,
+     "name": "Eyüp Aydın",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-davinson-sanchez",
+     "no": 6,
+     "name": "Davinson Sánchez",
+     "pos": "DF",
+     "nat": "COL"
+    },
+    {
+     "id": "galatasaray-roland-sallai",
+     "no": 7,
+     "name": "Roland Sallai",
+     "pos": "DF",
+     "nat": "HUN"
+    },
+    {
+     "id": "galatasaray-gabriel-sara",
+     "no": 8,
+     "name": "Gabriel Sara",
+     "pos": "MF",
+     "nat": "BRA"
+    },
+    {
+     "id": "galatasaray-leroy-sane",
+     "no": 10,
+     "name": "Leroy Sané",
+     "pos": "FW",
+     "nat": "GER"
+    },
+    {
+     "id": "galatasaray-yunus-akgun",
+     "no": 11,
+     "name": "Yunus Akgün",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-eren-elmali",
+     "no": 17,
+     "name": "Eren Elmalı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-lesley-ugochukwu",
+     "no": 18,
+     "name": "Lesley Ugochukwu",
+     "pos": "MF",
+     "nat": "FRA"
+    },
+    {
+     "id": "galatasaray-gunay-guvenc",
+     "no": 19,
+     "name": "Günay Güvenç",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-ilkay-gundogan",
+     "no": 20,
+     "name": "İlkay Gündoğan",
+     "pos": "MF",
+     "nat": "GER"
+    },
+    {
+     "id": "galatasaray-deniz-gul",
+     "no": 21,
+     "name": "Deniz Gül",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-kaan-ayhan",
+     "no": 23,
+     "name": "Kaan Ayhan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-jankat-yilmaz",
+     "no": 24,
+     "name": "Jankat Yılmaz",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-rafael-leao",
+     "no": 27,
+     "name": "Rafael Leão",
+     "pos": "FW",
+     "nat": "POR"
+    },
+    {
+     "id": "galatasaray-armando-guner",
+     "no": 29,
+     "name": "Armando Güner",
+     "pos": "MF",
+     "nat": "ARG"
+    },
+    {
+     "id": "galatasaray-lucas-torreira",
+     "no": 34,
+     "name": "Lucas Torreira",
+     "pos": "MF",
+     "nat": "URU"
+    },
+    {
+     "id": "galatasaray-abdulkerim-bardakci",
+     "no": 42,
+     "name": "Abdülkerim Bardakcı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-victor-osimhen",
+     "no": 45,
+     "name": "Victor Osimhen",
+     "pos": "FW",
+     "nat": "NGA"
+    },
+    {
+     "id": "galatasaray-baris-yilmaz",
+     "no": 53,
+     "name": "Barış Yılmaz",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-arda-yilmaz",
+     "no": 60,
+     "name": "Arda Yılmaz",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-ada-yuzgec",
+     "no": 62,
+     "name": "Ada Yüzgeç",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-enes-buyuk",
+     "no": 70,
+     "name": "Enes Büyük",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-berat-lus",
+     "no": 73,
+     "name": "Berat Luş",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-renato-nhaga",
+     "no": 74,
+     "name": "Renato Nhaga",
+     "pos": "MF",
+     "nat": "GNB"
+    },
+    {
+     "id": "galatasaray-aleksey-batrakov",
+     "no": 83,
+     "name": "Aleksey Batrakov",
+     "pos": "MF",
+     "nat": "RUS"
+    },
+    {
+     "id": "galatasaray-kazimcan-karatas",
+     "no": 88,
+     "name": "Kazımcan Karataş",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-wilfried-singo",
+     "no": 90,
+     "name": "Wilfried Singo",
+     "pos": "DF",
+     "nat": "CIV"
+    },
+    {
+     "id": "galatasaray-arda-unyay",
+     "no": 91,
+     "name": "Arda Ünyay",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "galatasaray-mario-lemina",
+     "no": 99,
+     "name": "Mario Lemina",
+     "pos": "MF",
+     "nat": "GAB"
+    }
+   ]
+  },
+  {
+   "id": "gaziantep",
+   "name": "Gaziantep FK",
+   "city": "Gaziantep",
+   "coach": "Orhan Ak",
+   "wikipedia": "Gaziantep F.K.",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "gaziantep-luis-perez",
+     "no": 2,
+     "name": "Luis Pérez",
+     "pos": "DF",
+     "nat": "ESP"
+    },
+    {
+     "id": "gaziantep-drissa-camara",
+     "no": 3,
+     "name": "Drissa Camara",
+     "pos": "MF",
+     "nat": "CIV"
+    },
+    {
+     "id": "gaziantep-arda-kizildag",
+     "no": 4,
+     "name": "Arda Kızıldağ",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-efe-sarikaya",
+     "no": 5,
+     "name": "Efe Sarıkaya",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-ulrich-meleke",
+     "no": 6,
+     "name": "Ulrich Meleke",
+     "pos": "MF",
+     "nat": "CIV"
+    },
+    {
+     "id": "gaziantep-juninho-bacuna",
+     "no": 7,
+     "name": "Juninho Bacuna",
+     "pos": "MF",
+     "nat": "CUW"
+    },
+    {
+     "id": "gaziantep-victor-gidado",
+     "no": 8,
+     "name": "Victor Gidado",
+     "pos": "MF",
+     "nat": "NGA"
+    },
+    {
+     "id": "gaziantep-trivante-stewart",
+     "no": 9,
+     "name": "Trivante Stewart",
+     "pos": "FW",
+     "nat": "JAM"
+    },
+    {
+     "id": "gaziantep-kacper-kozlowski",
+     "no": 10,
+     "name": "Kacper Kozłowski",
+     "pos": "MF",
+     "nat": "POL"
+    },
+    {
+     "id": "gaziantep-mirza-cihan",
+     "no": 11,
+     "name": "Mirza Cihan",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-myenty-abena",
+     "no": 14,
+     "name": "Myenty Abena",
+     "pos": "DF",
+     "nat": "SUR"
+    },
+    {
+     "id": "gaziantep-karamba-gassama",
+     "no": 17,
+     "name": "Karamba Gassama",
+     "pos": "MF",
+     "nat": "GAM"
+    },
+    {
+     "id": "gaziantep-deian-sorescu",
+     "no": 18,
+     "name": "Deian Sorescu",
+     "pos": "DF",
+     "nat": "ROU"
+    },
+    {
+     "id": "gaziantep-serdar-dursun",
+     "no": 19,
+     "name": "Serdar Dursun",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-abakar-sylla",
+     "no": 21,
+     "name": "Abakar Sylla",
+     "pos": "DF",
+     "nat": "CIV"
+    },
+    {
+     "id": "gaziantep-sontje-hansen",
+     "no": 22,
+     "name": "Sontje Hansen",
+     "pos": "FW",
+     "nat": "CUW"
+    },
+    {
+     "id": "gaziantep-kerim-calhanoglu",
+     "no": 23,
+     "name": "Kerim Çalhanoğlu",
+     "pos": "DF",
+     "nat": "GER"
+    },
+    {
+     "id": "gaziantep-kacper-tobiasz",
+     "no": 25,
+     "name": "Kacper Tobiasz",
+     "pos": "GK",
+     "nat": "POL"
+    },
+    {
+     "id": "gaziantep-enver-kulasin",
+     "no": 27,
+     "name": "Enver Kulašin",
+     "pos": "FW",
+     "nat": "BIH"
+    },
+    {
+     "id": "gaziantep-halil-dervisoglu",
+     "no": 28,
+     "name": "Halil Dervişoğlu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-nazim-sangare",
+     "no": 30,
+     "name": "Nazım Sangaré",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-ataberk-dadakdeniz",
+     "no": 35,
+     "name": "Ataberk Dadakdeniz",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-alexandru-maxim",
+     "no": 44,
+     "name": "Alexandru Maxim",
+     "pos": "MF",
+     "nat": "ROU"
+    },
+    {
+     "id": "gaziantep-ali-osman-kalin",
+     "no": 46,
+     "name": "Ali Osman Kalın",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-ogun-ozcicek",
+     "no": 61,
+     "name": "Ogün Özçiçek",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-sabahattin-destici",
+     "no": 77,
+     "name": "Sabahattin Destici",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-cemilhan-aslan",
+     "no": 81,
+     "name": "Cemilhan Aslan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-ibrahim-kagan-alkis",
+     "no": 95,
+     "name": "İbrahim Kağan Alkış",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "gaziantep-fuat-bavuk",
+     "no": 97,
+     "name": "Fuat Bavuk",
+     "pos": "FW",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "genclerbirligi",
+   "name": "Gençlerbirliği",
+   "city": "Ankara",
+   "coach": "Bernd Storck",
+   "wikipedia": "Gençlerbirliği S.K.",
+   "squadAsOf": "21 September 2026",
+   "players": [
+    {
+     "id": "genclerbirligi-thalisson",
+     "no": 2,
+     "name": "Thalisson",
+     "pos": "DF",
+     "nat": "BRA"
+    },
+    {
+     "id": "genclerbirligi-hamza-aydar",
+     "no": 3,
+     "name": "Hamza Aydar",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-peter-etebo",
+     "no": 5,
+     "name": "Peter Etebo",
+     "pos": "MF",
+     "nat": "NGA"
+    },
+    {
+     "id": "genclerbirligi-dimitrios-goutas",
+     "no": 6,
+     "name": "Dimitrios Goutas",
+     "pos": "DF",
+     "nat": "GRE"
+    },
+    {
+     "id": "genclerbirligi-tiago-gouveia",
+     "no": 7,
+     "name": "Tiago Gouveia",
+     "pos": "MF",
+     "nat": "POR"
+    },
+    {
+     "id": "genclerbirligi-pedro-mendes",
+     "no": 9,
+     "name": "Pedro Mendes",
+     "pos": "FW",
+     "nat": "POR"
+    },
+    {
+     "id": "genclerbirligi-franco-tongya",
+     "no": 10,
+     "name": "Franco Tongya",
+     "pos": "MF",
+     "nat": "ITA"
+    },
+    {
+     "id": "genclerbirligi-kevin-rodrigues",
+     "no": 11,
+     "name": "Kévin Rodrigues",
+     "pos": "DF",
+     "nat": "POR"
+    },
+    {
+     "id": "genclerbirligi-victor-orakpo",
+     "no": 12,
+     "name": "Victor Orakpo",
+     "pos": "FW",
+     "nat": "NGA"
+    },
+    {
+     "id": "genclerbirligi-pedro-pereira",
+     "no": 13,
+     "name": "Pedro Pereira",
+     "pos": "DF",
+     "nat": "POR"
+    },
+    {
+     "id": "genclerbirligi-adama-traore",
+     "no": 14,
+     "name": "Adama Traoré",
+     "pos": "MF",
+     "nat": "MLI"
+    },
+    {
+     "id": "genclerbirligi-arda-cagan-celik",
+     "no": 15,
+     "name": "Arda Çağan Çelik",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-erk-aslan",
+     "no": 17,
+     "name": "Erk Aslan",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-cheikh-niasse",
+     "no": 19,
+     "name": "Cheikh Niasse",
+     "pos": "MF",
+     "nat": "SEN"
+    },
+    {
+     "id": "genclerbirligi-sekou-koita",
+     "no": 20,
+     "name": "Sékou Koïta",
+     "pos": "FW",
+     "nat": "MLI"
+    },
+    {
+     "id": "genclerbirligi-gokhan-akkan",
+     "no": 23,
+     "name": "Gökhan Akkan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-ogulcan-ulgun",
+     "no": 35,
+     "name": "Oğulcan Ülgün",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-ousmane-diabate",
+     "no": 42,
+     "name": "Ousmane Diabaté",
+     "pos": "MF",
+     "nat": "GUI"
+    },
+    {
+     "id": "genclerbirligi-prince-martor-jr",
+     "no": 45,
+     "name": "Prince Martor Jr.",
+     "pos": "FW",
+     "nat": "LBR"
+    },
+    {
+     "id": "genclerbirligi-salih-ucan",
+     "no": 48,
+     "name": "Salih Uçan",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-goktug-erdem",
+     "no": 52,
+     "name": "Göktuğ Erdem",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-ensar-cavusoglu",
+     "no": 53,
+     "name": "Ensar Çavuşoğlu",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-berk-deniz-cukurcu",
+     "no": 61,
+     "name": "Berk Deniz Çukurcu",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-irfan-can-egribayat",
+     "no": 70,
+     "name": "İrfan Can Eğribayat",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-abdurrahim-dursun",
+     "no": 77,
+     "name": "Abdurrahim Dursun",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-rafael-luis",
+     "no": 83,
+     "name": "Rafael Luís",
+     "pos": "MF",
+     "nat": "POR"
+    },
+    {
+     "id": "genclerbirligi-firatcan-uzum",
+     "no": 88,
+     "name": "Fıratcan Üzüm",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-metehan-baltaci",
+     "no": 90,
+     "name": "Metehan Baltacı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "genclerbirligi-ayaz-ozcan",
+     "no": 99,
+     "name": "Ayaz Özcan",
+     "pos": "FW",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "goztepe",
+   "name": "Göztepe",
+   "city": "İzmir",
+   "coach": "Stanimir Stoilov",
+   "wikipedia": "Göztepe S.K.",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "goztepe-arda-ozcimen",
+     "no": 1,
+     "name": "Arda Özçimen",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-arda-okan-kurtulan",
+     "no": 2,
+     "name": "Arda Okan Kurtulan",
+     "pos": "MF",
+     "nat": "ALB"
+    },
+    {
+     "id": "goztepe-allan-godoi",
+     "no": 3,
+     "name": "Allan Godói",
+     "pos": "DF",
+     "nat": "BRA"
+    },
+    {
+     "id": "goztepe-taha-altikardes",
+     "no": 4,
+     "name": "Taha Altıkardeş",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-rhaldney",
+     "no": 5,
+     "name": "Rhaldney",
+     "pos": "MF",
+     "nat": "BRA"
+    },
+    {
+     "id": "goztepe-alex-matos",
+     "no": 6,
+     "name": "Alex Matos",
+     "pos": "MF",
+     "nat": "ENG"
+    },
+    {
+     "id": "goztepe-andre-henrique",
+     "no": 7,
+     "name": "André Henrique",
+     "pos": "FW",
+     "nat": "BRA"
+    },
+    {
+     "id": "goztepe-alexis-antunes",
+     "no": 8,
+     "name": "Alexis Antunes",
+     "pos": "MF",
+     "nat": "SUI"
+    },
+    {
+     "id": "goztepe-juan",
+     "no": 9,
+     "name": "Juan",
+     "pos": "FW",
+     "nat": "BRA"
+    },
+    {
+     "id": "goztepe-efkan-bekiroglu",
+     "no": 10,
+     "name": "Efkan Bekiroğlu",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-richard-akonnor",
+     "no": 12,
+     "name": "Richard Akonnor",
+     "pos": "DF",
+     "nat": "UAE"
+    },
+    {
+     "id": "goztepe-ege-yildirim",
+     "no": 13,
+     "name": "Ege Yıldırım",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-bekir-turac-boke",
+     "no": 14,
+     "name": "Bekir Turaç Böke",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-ogun-bayrak",
+     "no": 16,
+     "name": "Ogün Bayrak",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-gokdeniz-bayrakdar",
+     "no": 17,
+     "name": "Gökdeniz Bayrakdar",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-tino-anjorin",
+     "no": 18,
+     "name": "Tino Anjorin",
+     "pos": "MF",
+     "nat": "ENG"
+    },
+    {
+     "id": "goztepe-noah-sonko-sundberg",
+     "no": 19,
+     "name": "Noah Sonko Sundberg",
+     "pos": "DF",
+     "nat": "GAM"
+    },
+    {
+     "id": "goztepe-novatus-miroshi",
+     "no": 20,
+     "name": "Novatus Miroshi",
+     "pos": "DF",
+     "nat": "TAN"
+    },
+    {
+     "id": "goztepe-nevzat-uzel",
+     "no": 21,
+     "name": "Nevzat Üzel",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-sinclair-armstrong",
+     "no": 22,
+     "name": "Sinclair Armstrong",
+     "pos": "FW",
+     "nat": "IRL"
+    },
+    {
+     "id": "goztepe-furkan-bayir",
+     "no": 23,
+     "name": "Furkan Bayır",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-luka-gugeshashvili",
+     "no": 25,
+     "name": "Luka Gugeshashvili",
+     "pos": "GK",
+     "nat": "GEO"
+    },
+    {
+     "id": "goztepe-malcom-bokele",
+     "no": 26,
+     "name": "Malcom Bokele",
+     "pos": "DF",
+     "nat": "CMR"
+    },
+    {
+     "id": "goztepe-ibrahim-sabra",
+     "no": 27,
+     "name": "Ibrahim Sabra",
+     "pos": "FW",
+     "nat": "JOR"
+    },
+    {
+     "id": "goztepe-mehmet-samil-ozturk",
+     "no": 33,
+     "name": "Mehmet Şamil Öztürk",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "goztepe-janderson",
+     "no": 39,
+     "name": "Janderson",
+     "pos": "FW",
+     "nat": "BRA"
+    }
+   ]
+  },
+  {
+   "id": "kasimpasa",
+   "name": "Kasımpaşa",
+   "city": "İstanbul",
+   "coach": "Alfred Schreuder",
+   "wikipedia": "Kasımpaşa S.K.",
+   "squadAsOf": "4 October 2026",
+   "players": [
+    {
+     "id": "kasimpasa-andreas-gianniotis",
+     "no": 1,
+     "name": "Andreas Gianniotis",
+     "pos": "GK",
+     "nat": "GRE"
+    },
+    {
+     "id": "kasimpasa-claudio-winck",
+     "no": 2,
+     "name": "Cláudio Winck",
+     "pos": "DF",
+     "nat": "BRA"
+    },
+    {
+     "id": "kasimpasa-adem-arous",
+     "no": 4,
+     "name": "Adem Arous",
+     "pos": "DF",
+     "nat": "TUN"
+    },
+    {
+     "id": "kasimpasa-jakob-jessen",
+     "no": 5,
+     "name": "Jakob Jessen",
+     "pos": "DF",
+     "nat": "DEN"
+    },
+    {
+     "id": "kasimpasa-ali-yavuz-kol",
+     "no": 7,
+     "name": "Ali Yavuz Kol",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-atakan-mujde",
+     "no": 8,
+     "name": "Atakan Müjde",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-adrian-benedyczak",
+     "no": 9,
+     "name": "Adrian Benedyczak",
+     "pos": "FW",
+     "nat": "POL"
+    },
+    {
+     "id": "kasimpasa-haris-hajradinovic",
+     "no": 10,
+     "name": "Haris Hajradinović",
+     "pos": "MF",
+     "nat": "BIH"
+    },
+    {
+     "id": "kasimpasa-thiemoko-diarra",
+     "no": 11,
+     "name": "Thiemoko Diarra",
+     "pos": "FW",
+     "nat": "MLI"
+    },
+    {
+     "id": "kasimpasa-mortadha-ben-ouanes",
+     "no": 12,
+     "name": "Mortadha Ben Ouanes",
+     "pos": "MF",
+     "nat": "TUN"
+    },
+    {
+     "id": "kasimpasa-kevin-mouanga",
+     "no": 14,
+     "name": "Kévin Mouanga",
+     "pos": "DF",
+     "nat": "FRA"
+    },
+    {
+     "id": "kasimpasa-andri-baldursson",
+     "no": 16,
+     "name": "Andri Baldursson",
+     "pos": "MF",
+     "nat": "ISL"
+    },
+    {
+     "id": "kasimpasa-jesurun-rak-sakyi",
+     "no": 17,
+     "name": "Jesurun Rak-Sakyi",
+     "pos": "FW",
+     "nat": "GHA"
+    },
+    {
+     "id": "kasimpasa-omer-bayram",
+     "no": 18,
+     "name": "Ömer Bayram",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-marcus-rafferty",
+     "no": 19,
+     "name": "Marcus Rafferty",
+     "pos": "MF",
+     "nat": "SWE"
+    },
+    {
+     "id": "kasimpasa-kamil-corekci",
+     "no": 22,
+     "name": "Kamil Çörekçi",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-sinan-alkas",
+     "no": 23,
+     "name": "Sinan Alkaş",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-salih-arici",
+     "no": 24,
+     "name": "Salih Arıcı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-ali-emre-yanar",
+     "no": 25,
+     "name": "Ali Emre Yanar",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-kerem-demirbay",
+     "no": 26,
+     "name": "Kerem Demirbay",
+     "pos": "MF",
+     "nat": "GER"
+    },
+    {
+     "id": "kasimpasa-matei-ilie",
+     "no": 27,
+     "name": "Matei Ilie",
+     "pos": "DF",
+     "nat": "ROU"
+    },
+    {
+     "id": "kasimpasa-ahmet-taha-dagbasi",
+     "no": 30,
+     "name": "Ahmet Taha Dağbaşı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-fousseni-diabate",
+     "no": 34,
+     "name": "Fousseni Diabaté",
+     "pos": "MF",
+     "nat": "MLI"
+    },
+    {
+     "id": "kasimpasa-sercan-deniz",
+     "no": 35,
+     "name": "Sercan Deniz",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-ayberk-karapo",
+     "no": 45,
+     "name": "Ayberk Karapo",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-guven-yalcin",
+     "no": 50,
+     "name": "Güven Yalçın",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-elson-mendes",
+     "no": 51,
+     "name": "Elson Mendes",
+     "pos": "MF",
+     "nat": "CPV"
+    },
+    {
+     "id": "kasimpasa-ege-albayrak",
+     "no": 61,
+     "name": "Ege Albayrak",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-emirhan-boz",
+     "no": 66,
+     "name": "Emirhan Boz",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-muhammed-emin-bektas",
+     "no": 99,
+     "name": "Muhammed Emin Bektaş",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "kasimpasa-godfried-frimpong",
+     "no": null,
+     "name": "Godfried Frimpong",
+     "pos": "DF",
+     "nat": "NED"
+    },
+    {
+     "id": "kasimpasa-emirhan-yigit",
+     "no": null,
+     "name": "Emirhan Yiğit",
+     "pos": "FW",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "kocaelispor",
+   "name": "Kocaelispor",
+   "city": "Kocaeli",
+   "coach": "Selçuk İnan",
+   "wikipedia": "Kocaelispor",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "kocaelispor-aleksandar-jovanovic",
+     "no": 1,
+     "name": "Aleksandar Jovanović",
+     "pos": "GK",
+     "nat": "SRB"
+    },
+    {
+     "id": "kocaelispor-anfernee-dijksteel",
+     "no": 2,
+     "name": "Anfernee Dijksteel",
+     "pos": "DF",
+     "nat": "SUR"
+    },
+    {
+     "id": "kocaelispor-muharrem-cinan",
+     "no": 3,
+     "name": "Muharrem Cinan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-tanguy-zoukrou",
+     "no": 4,
+     "name": "Tanguy Zoukrou",
+     "pos": "DF",
+     "nat": "FRA"
+    },
+    {
+     "id": "kocaelispor-emir-ortakaya",
+     "no": 5,
+     "name": "Emir Ortakaya",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-matej-maglica",
+     "no": 6,
+     "name": "Matej Maglica",
+     "pos": "DF",
+     "nat": "CRO"
+    },
+    {
+     "id": "kocaelispor-dan-agyei",
+     "no": 7,
+     "name": "Dan Agyei",
+     "pos": "FW",
+     "nat": "GHA"
+    },
+    {
+     "id": "kocaelispor-tobias-gulliksen",
+     "no": 8,
+     "name": "Tobias Gulliksen",
+     "pos": "MF",
+     "nat": "NOR"
+    },
+    {
+     "id": "kocaelispor-bruno-petkovic",
+     "no": 9,
+     "name": "Bruno Petković",
+     "pos": "FW",
+     "nat": "CRO"
+    },
+    {
+     "id": "kocaelispor-berkan-kutlu",
+     "no": 10,
+     "name": "Berkan Kutlu",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-goncalo-sousa",
+     "no": 11,
+     "name": "Gonçalo Sousa",
+     "pos": "FW",
+     "nat": "POR"
+    },
+    {
+     "id": "kocaelispor-show",
+     "no": 14,
+     "name": "Show",
+     "pos": "MF",
+     "nat": "ANG"
+    },
+    {
+     "id": "kocaelispor-arda-ozyar",
+     "no": 17,
+     "name": "Arda Özyar",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-hulusi-destici",
+     "no": 18,
+     "name": "Hulusi Destici",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-haydar-karatas",
+     "no": 19,
+     "name": "Haydar Karataş",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-mahamadou-susoho",
+     "no": 20,
+     "name": "Mahamadou Susoho",
+     "pos": "MF",
+     "nat": "ESP"
+    },
+    {
+     "id": "kocaelispor-massadio-haidara",
+     "no": 21,
+     "name": "Massadio Haïdara",
+     "pos": "DF",
+     "nat": "MLI"
+    },
+    {
+     "id": "kocaelispor-ugur-kaan-yildiz",
+     "no": 22,
+     "name": "Uğur Kaan Yıldız",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-onurcan-piri",
+     "no": 23,
+     "name": "Onurcan Piri",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-metehan-altunbas",
+     "no": 26,
+     "name": "Metehan Altunbaş",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-ege-bilim",
+     "no": 27,
+     "name": "Ege Bilim",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-makana-baku",
+     "no": 32,
+     "name": "Makana Baku",
+     "pos": "MF",
+     "nat": "GER"
+    },
+    {
+     "id": "kocaelispor-onur-oztonga",
+     "no": 41,
+     "name": "Onur Öztonga",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-tayfur-bingol",
+     "no": 75,
+     "name": "Tayfur Bingöl",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-serhat-oztasdelen",
+     "no": 83,
+     "name": "Serhat Öztaşdelen",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-bedirhan-yildiz",
+     "no": 89,
+     "name": "Bedirhan Yıldız",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-florian-aye",
+     "no": 97,
+     "name": "Florian Ayé",
+     "pos": "FW",
+     "nat": "FRA"
+    },
+    {
+     "id": "kocaelispor-talha-polat",
+     "no": 98,
+     "name": "Talha Polat",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "kocaelispor-rigoberto-rivas",
+     "no": 99,
+     "name": "Rigoberto Rivas",
+     "pos": "FW",
+     "nat": "HON"
+    }
+   ]
+  },
+  {
+   "id": "konyaspor",
+   "name": "Konyaspor",
+   "city": "Konya",
+   "coach": "İlhan Palut",
+   "wikipedia": "Konyaspor",
+   "squadAsOf": "2 September 2026",
+   "players": [
+    {
+     "id": "konyaspor-deniz-ertas",
+     "no": 1,
+     "name": "Deniz Ertaş",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-ahmet-oguz",
+     "no": 2,
+     "name": "Ahmet Oğuz",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-arif-bosluk",
+     "no": 3,
+     "name": "Arif Boşluk",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-adil-demirbag",
+     "no": 4,
+     "name": "Adil Demirbağ",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-ugurcan-yazgili",
+     "no": 5,
+     "name": "Uğurcan Yazğılı",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-diogo-goncalves",
+     "no": 7,
+     "name": "Diogo Gonçalves",
+     "pos": "MF",
+     "nat": "POR"
+    },
+    {
+     "id": "konyaspor-marko-jevtovic",
+     "no": 8,
+     "name": "Marko Jevtović",
+     "pos": "MF",
+     "nat": "SRB"
+    },
+    {
+     "id": "konyaspor-deniz-turuc",
+     "no": 9,
+     "name": "Deniz Türüç",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-enis-bardhi",
+     "no": 10,
+     "name": "Enis Bardhi",
+     "pos": "MF",
+     "nat": "MKD"
+    },
+    {
+     "id": "konyaspor-jackson-muleka",
+     "no": 11,
+     "name": "Jackson Muleka",
+     "pos": "FW",
+     "nat": "COD"
+    },
+    {
+     "id": "konyaspor-bahadir-han-gungordu",
+     "no": 13,
+     "name": "Bahadır Han Güngördü",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-chidozie-awaziem",
+     "no": 15,
+     "name": "Chidozie Awaziem",
+     "pos": "DF",
+     "nat": "NGA"
+    },
+    {
+     "id": "konyaspor-ata-yanik",
+     "no": 16,
+     "name": "Ata Yanık",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-yhoan-andzouana",
+     "no": 17,
+     "name": "Yhoan Andzouana",
+     "pos": "DF",
+     "nat": "CGO"
+    },
+    {
+     "id": "konyaspor-ebrima-colley",
+     "no": 19,
+     "name": "Ebrima Colley",
+     "pos": "FW",
+     "nat": "GAM"
+    },
+    {
+     "id": "konyaspor-rayyan-baniya",
+     "no": 22,
+     "name": "Rayyan Baniya",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-mucahit-ibrahimoglu",
+     "no": 24,
+     "name": "Mücahit İbrahimoğlu",
+     "pos": "MF",
+     "nat": "AUT"
+    },
+    {
+     "id": "konyaspor-omer-cobanoglu",
+     "no": 25,
+     "name": "Ömer Çobanoğlu",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-arthur-masuaku",
+     "no": 26,
+     "name": "Arthur Masuaku",
+     "pos": "DF",
+     "nat": "COD"
+    },
+    {
+     "id": "konyaspor-egemen-aydin",
+     "no": 29,
+     "name": "Egemen Aydın",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-da-mata",
+     "no": 41,
+     "name": "Da Mata",
+     "pos": "DF",
+     "nat": "BRA"
+    },
+    {
+     "id": "konyaspor-mostafa-mohamed",
+     "no": 42,
+     "name": "Mostafa Mohamed",
+     "pos": "DF",
+     "nat": "EGY"
+    },
+    {
+     "id": "konyaspor-emir-bars",
+     "no": 45,
+     "name": "Emir Bars",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-emir-gundogdu",
+     "no": 65,
+     "name": "Emir Gündoğdu",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-rajmund-toth",
+     "no": 66,
+     "name": "Rajmund Tóth",
+     "pos": "MF",
+     "nat": "HUN"
+    },
+    {
+     "id": "konyaspor-melih-ibrahimoglu",
+     "no": 77,
+     "name": "Melih İbrahimoğlu",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "konyaspor-jean-luc-dompe",
+     "no": 91,
+     "name": "Jean-Luc Dompé",
+     "pos": "FW",
+     "nat": "FRA"
+    },
+    {
+     "id": "konyaspor-enis-destan",
+     "no": 94,
+     "name": "Enis Destan",
+     "pos": "FW",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "rizespor",
+   "name": "Çaykur Rizespor",
+   "city": "Rize",
+   "coach": "Recep Uçar",
+   "wikipedia": "Çaykur Rizespor",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "rizespor-husniddin-aliqulov",
+     "no": 2,
+     "name": "Husniddin Aliqulov",
+     "pos": "DF",
+     "nat": "UZB"
+    },
+    {
+     "id": "rizespor-attila-mocsi",
+     "no": 4,
+     "name": "Attila Mocsi",
+     "pos": "DF",
+     "nat": "HUN"
+    },
+    {
+     "id": "rizespor-tayyip-talha-sanuc",
+     "no": 5,
+     "name": "Tayyip Talha Sanuç",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-moussa-diakite",
+     "no": 6,
+     "name": "Moussa Diakité",
+     "pos": "MF",
+     "nat": "MLI"
+    },
+    {
+     "id": "rizespor-valentin-mihaila",
+     "no": 7,
+     "name": "Valentin Mihăilă",
+     "pos": "MF",
+     "nat": "ROU"
+    },
+    {
+     "id": "rizespor-dal-varesanovic",
+     "no": 8,
+     "name": "Dal Varešanović",
+     "pos": "MF",
+     "nat": "BIH"
+    },
+    {
+     "id": "rizespor-ali-sowe",
+     "no": 9,
+     "name": "Ali Sowe",
+     "pos": "FW",
+     "nat": "GAM"
+    },
+    {
+     "id": "rizespor-ibrahim-olawoyin",
+     "no": 10,
+     "name": "Ibrahim Olawoyin",
+     "pos": "MF",
+     "nat": "NGA"
+    },
+    {
+     "id": "rizespor-adedire-mebude",
+     "no": 11,
+     "name": "Adedire Mebude",
+     "pos": "FW",
+     "nat": "SCO"
+    },
+    {
+     "id": "rizespor-taylan-antalyali",
+     "no": 14,
+     "name": "Taylan Antalyalı",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-zakaria-ariss",
+     "no": 17,
+     "name": "Zakaria Ariss",
+     "pos": "DF",
+     "nat": "MAR"
+    },
+    {
+     "id": "rizespor-umut-erdem",
+     "no": 19,
+     "name": "Umut Erdem",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-qazim-laci",
+     "no": 20,
+     "name": "Qazim Laçi",
+     "pos": "MF",
+     "nat": "ALB"
+    },
+    {
+     "id": "rizespor-siaka-bakayoko",
+     "no": 21,
+     "name": "Siaka Bakayoko",
+     "pos": "DF",
+     "nat": "FRA"
+    },
+    {
+     "id": "rizespor-ahmed-kutucu",
+     "no": 23,
+     "name": "Ahmed Kutucu",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-gennaro-borrelli",
+     "no": 29,
+     "name": "Gennaro Borrelli",
+     "pos": "FW",
+     "nat": "ITA"
+    },
+    {
+     "id": "rizespor-zafer-gorgen",
+     "no": 30,
+     "name": "Zafer Görgen",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-hasan-done",
+     "no": 31,
+     "name": "Hasan Döne",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-taha-sahin",
+     "no": 37,
+     "name": "Taha Şahin",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-emirhan-yilmaz",
+     "no": 47,
+     "name": "Emirhan Yılmaz",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-iustin-doicaru",
+     "no": 53,
+     "name": "Iustin Doicaru",
+     "pos": "FW",
+     "nat": "ROU"
+    },
+    {
+     "id": "rizespor-mithat-pala",
+     "no": 54,
+     "name": "Mithat Pala",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-can-bozdogan",
+     "no": 70,
+     "name": "Can Bozdoğan",
+     "pos": "MF",
+     "nat": "GER"
+    },
+    {
+     "id": "rizespor-yahia-fofana",
+     "no": 75,
+     "name": "Yahia Fofana",
+     "pos": "GK",
+     "nat": "CIV"
+    },
+    {
+     "id": "rizespor-mustafa-coskun-tosun",
+     "no": 80,
+     "name": "Mustafa Coşkun Tosun",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-modibo-sagnan",
+     "no": 93,
+     "name": "Modibo Sagnan",
+     "pos": "DF",
+     "nat": "MLI"
+    },
+    {
+     "id": "rizespor-yakup-ayan",
+     "no": 94,
+     "name": "Yakup Ayan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-efe-dogan",
+     "no": 97,
+     "name": "Efe Doğan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "rizespor-emrecan-bulut",
+     "no": 99,
+     "name": "Emrecan Bulut",
+     "pos": "FW",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "samsunspor",
+   "name": "Samsunspor",
+   "city": "Samsun",
+   "coach": "Nenad Bjelica",
+   "wikipedia": "Samsunspor",
+   "squadAsOf": "16 September 2026",
+   "players": [
+    {
+     "id": "samsunspor-okan-kocuk",
+     "no": 1,
+     "name": "Okan Kocuk",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-joe-mendes",
+     "no": 2,
+     "name": "Joe Mendes",
+     "pos": "DF",
+     "nat": "SWE"
+    },
+    {
+     "id": "samsunspor-igor-drapinski",
+     "no": 3,
+     "name": "Igor Drapiński",
+     "pos": "DF",
+     "nat": "POL"
+    },
+    {
+     "id": "samsunspor-elliot-watt",
+     "no": 4,
+     "name": "Elliot Watt",
+     "pos": "MF",
+     "nat": "SCO"
+    },
+    {
+     "id": "samsunspor-celil-yuksel",
+     "no": 5,
+     "name": "Celil Yüksel",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-elayis-tavsan",
+     "no": 7,
+     "name": "Elayis Tavşan",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-samed-onur",
+     "no": 8,
+     "name": "Samed Onur",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-tanguy-coulibaly",
+     "no": 10,
+     "name": "Tanguy Coulibaly",
+     "pos": "MF",
+     "nat": "FRA"
+    },
+    {
+     "id": "samsunspor-emre-kilinc",
+     "no": 11,
+     "name": "Emre Kılınç",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-efe-yigit-ustun",
+     "no": 13,
+     "name": "Efe Yiğit Üstün",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-fatih-kaya",
+     "no": 14,
+     "name": "Fatih Kaya",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-jaures-assoumou",
+     "no": 15,
+     "name": "Jaurès Assoumou",
+     "pos": "FW",
+     "nat": "CIV"
+    },
+    {
+     "id": "samsunspor-strahinja-erakovic",
+     "no": 16,
+     "name": "Strahinja Eraković",
+     "pos": "DF",
+     "nat": "SRB"
+    },
+    {
+     "id": "samsunspor-logi-tomasson",
+     "no": 17,
+     "name": "Logi Tómasson",
+     "pos": "DF",
+     "nat": "ISL"
+    },
+    {
+     "id": "samsunspor-mohamed-bayo",
+     "no": 18,
+     "name": "Mohamed Bayo",
+     "pos": "FW",
+     "nat": "GUI"
+    },
+    {
+     "id": "samsunspor-oskar-ohlenschlaeger",
+     "no": 19,
+     "name": "Oskar Øhlenschlæger",
+     "pos": "MF",
+     "nat": "DEN"
+    },
+    {
+     "id": "samsunspor-yalcin-kayan",
+     "no": 20,
+     "name": "Yalçın Kayan",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-yunus-emre-cift",
+     "no": 22,
+     "name": "Yunus Emre Çift",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-enes-albak",
+     "no": 23,
+     "name": "Enes Albak",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-bilal-bayazit",
+     "no": 25,
+     "name": "Bilal Bayazıt",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-mustafa-tan",
+     "no": 29,
+     "name": "Mustafa Tan",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-saikuba-jarju",
+     "no": 30,
+     "name": "Saikuba Jarju",
+     "pos": "FW",
+     "nat": "GAM"
+    },
+    {
+     "id": "samsunspor-gabriele-guarino",
+     "no": 34,
+     "name": "Gabriele Guarino",
+     "pos": "DF",
+     "nat": "ITA"
+    },
+    {
+     "id": "samsunspor-anto-sekongo",
+     "no": 42,
+     "name": "Anto Sekongo",
+     "pos": "MF",
+     "nat": "MLI"
+    },
+    {
+     "id": "samsunspor-efe-berat-toruz",
+     "no": 48,
+     "name": "Efe Berat Töruz",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "samsunspor-afonso-sousa",
+     "no": 77,
+     "name": "Afonso Sousa",
+     "pos": "MF",
+     "nat": "POR"
+    },
+    {
+     "id": "samsunspor-bedirhan-cetin",
+     "no": 96,
+     "name": "Bedirhan Çetin",
+     "pos": "DF",
+     "nat": "TUR"
+    }
+   ]
+  },
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "city": "Trabzon",
+   "coach": "Thomas Reis",
+   "wikipedia": "Trabzonspor",
+   "squadAsOf": "4 September 2026",
+   "players": [
+    {
+     "id": "trabzonspor-ahmet-dogan-yildirim",
+     "no": 1,
+     "name": "Ahmet Doğan Yıldırım",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-batista-mendy",
+     "no": 3,
+     "name": "Batista Mendy",
+     "pos": "MF",
+     "nat": "FRA"
+    },
+    {
+     "id": "trabzonspor-samet-akaydin",
+     "no": 4,
+     "name": "Samet Akaydin",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-okay-yokuslu",
+     "no": 5,
+     "name": "Okay Yokuşlu",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-fabinho",
+     "no": 6,
+     "name": "Fabinho",
+     "pos": "MF",
+     "nat": "BRA"
+    },
+    {
+     "id": "trabzonspor-ernest-muci",
+     "no": 7,
+     "name": "Ernest Muçi",
+     "pos": "MF",
+     "nat": "ALB"
+    },
+    {
+     "id": "trabzonspor-benjamin-bouchouari",
+     "no": 8,
+     "name": "Benjamin Bouchouari",
+     "pos": "MF",
+     "nat": "MAR"
+    },
+    {
+     "id": "trabzonspor-franculino",
+     "no": 9,
+     "name": "Franculino",
+     "pos": "FW",
+     "nat": "GNB"
+    },
+    {
+     "id": "trabzonspor-mohamed-salah",
+     "no": 10,
+     "name": "Mohamed Salah",
+     "pos": "FW",
+     "nat": "EGY"
+    },
+    {
+     "id": "trabzonspor-ozan-tufan",
+     "no": 11,
+     "name": "Ozan Tufan",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-umut-nayir",
+     "no": 14,
+     "name": "Umut Nayir",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-stefan-savic",
+     "no": 15,
+     "name": "Stefan Savić",
+     "pos": "DF",
+     "nat": "MNE"
+    },
+    {
+     "id": "trabzonspor-ruslan-malinovskyi",
+     "no": 17,
+     "name": "Ruslan Malinovskyi",
+     "pos": "MF",
+     "nat": "UKR"
+    },
+    {
+     "id": "trabzonspor-mustafa-eskihellac",
+     "no": 19,
+     "name": "Mustafa Eskihellaç",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-wagner-pina",
+     "no": 20,
+     "name": "Wagner Pina",
+     "pos": "DF",
+     "nat": "CPV"
+    },
+    {
+     "id": "trabzonspor-andre-onana",
+     "no": 24,
+     "name": "André Onana",
+     "pos": "GK",
+     "nat": "CMR"
+    },
+    {
+     "id": "trabzonspor-onuralp-cevikkan",
+     "no": 25,
+     "name": "Onuralp Çevikkan",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-tim-jabol-folcarelli",
+     "no": 26,
+     "name": "Tim Jabol-Folcarelli",
+     "pos": "MF",
+     "nat": "FRA"
+    },
+    {
+     "id": "trabzonspor-chibuike-nwaiwu",
+     "no": 27,
+     "name": "Chibuike Nwaiwu",
+     "pos": "DF",
+     "nat": "NGA"
+    },
+    {
+     "id": "trabzonspor-paul-onuachu",
+     "no": 30,
+     "name": "Paul Onuachu",
+     "pos": "FW",
+     "nat": "NGA"
+    },
+    {
+     "id": "trabzonspor-cenk-ozkacar",
+     "no": 39,
+     "name": "Cenk Özkacar",
+     "pos": "DF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-arseniy-batahov",
+     "no": 44,
+     "name": "Arseniy Batahov",
+     "pos": "DF",
+     "nat": "UKR"
+    },
+    {
+     "id": "trabzonspor-sidny-lopes-cabral",
+     "no": 55,
+     "name": "Sidny Lopes Cabral",
+     "pos": "DF",
+     "nat": "CPV"
+    },
+    {
+     "id": "trabzonspor-melih-kabasakal",
+     "no": 57,
+     "name": "Melih Kabasakal",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-aral-simsir",
+     "no": 58,
+     "name": "Aral Şimşir",
+     "pos": "FW",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-cihan-canak",
+     "no": 61,
+     "name": "Cihan Çanak",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-noah-saviolo",
+     "no": 70,
+     "name": "Noah Saviolo",
+     "pos": "FW",
+     "nat": "POR"
+    },
+    {
+     "id": "trabzonspor-metehan-mimaroglu",
+     "no": 77,
+     "name": "Metehan Mimaroğlu",
+     "pos": "MF",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-erol-can-colak",
+     "no": 96,
+     "name": "Erol Can Çolak",
+     "pos": "GK",
+     "nat": "TUR"
+    },
+    {
+     "id": "trabzonspor-ali-habesoglu",
+     "no": 99,
+     "name": "Ali Habeşoğlu",
+     "pos": "MF",
+     "nat": "TUR"
+    }
+   ]
+  }
+ ]
+}
