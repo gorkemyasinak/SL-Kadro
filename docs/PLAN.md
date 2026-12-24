@@ -10,6 +10,7 @@ Sekiz menajer (insan ya da bot) 2026-27 Süper Lig kadrolarından oyuncu seçere
 
 | Konu | Öneri | Neden |
 |---|---|---|
+| Konumlandırma | Arkadaşlarla draft turnuvası: aynı çarktan oyuncu kapışıp karşı karşıya oynamak | Tek kişilik "çark çevir, kadro kur, simüle et" oyunları çok ve kolay kopyalanıyor (bölüm 2.1); bizi ayıran çok oyunculu taraf |
 | Seçim (draft) biçimi | Kulüp çarkı: her turda sana bir kulüp düşer, o kulübün kadrosundan bir oyuncu alırsın | "Kadrolardan seçme" fikrinin en doğal hali; sekiz kişi aynı anda seçer, kimse sıra beklemez |
 | Turnuva | 4'erli iki grup, ardından yarı final ve final | Herkes en az 3 maç oynar; tek maçta elenip çıkma olmaz |
 | Maç | 60-90 saniyelik simülasyon, devre arasında taktik ve oyuncu değişikliği | Mobilde kısa oturum; online tarafı hafif ve hileye kapalı |
@@ -30,6 +31,20 @@ Bu verinin sınırları:
 - Kadrolar yaz transfer dönemi sonunu yansıtıyor (takıma göre 27 Ağustos - 4 Ekim 2026). Ocak 2027 transfer dönemi dahil değil; dönem kapanınca veri yenilenmeli.
 - Wikipedia gönüllülerce düzenleniyor ve hata içerebiliyor. Örneğin Konyaspor'da Mostafa Mohamed defans, Galatasaray'da Roland Sallai defans olarak yazılmış. Mevkiler yalnızca dört geniş kategori (kaleci, defans, orta saha, forvet); sağ bek, stoper, kanat gibi ayrım yok.
 - Oyuncu gücü (rating), yaş, boy gibi alanlar yok. Bunlar ayrıca üretilmeli (bölüm 5).
+
+### 2.1 Benzer oyunlar: 38-0 türü
+
+Haziran 2026'da 38-0.app adlı web oyunu (NBA için yapılmış 82-0.com'dan esinlenerek) viral oldu ve onlarca klonu çıktı. Çekirdek döngü bizim kulüp çarkıyla aynı: çark bir kulüp ve sezon getirir, o kadrodan bir oyuncu seçersin, 11 mevki dolunca oyun 38 maçlık sezonu simüle eder ve hedef namağlup bitirmektir. Bir klon İngiltere App Store oyun listesinde bir numaraya çıktı. Süper Lig sürümleri de var (38-0.online, futbolle.com). Bu bilgiler mağaza sayfalarına ve haberlere dayanıyor; oyunlar elle denenmedi.
+
+| | 38-0 türü | Bu oyun |
+|---|---|---|
+| Rakip | Simüle edilen lig; çoğu sürüm tek kişilik | 8 menajer birbirine karşı |
+| Oyuncu havuzu | Tüm zamanlar, efsaneler dahil | Yalnızca 2026-27 sezonu |
+| Oyuncu paylaşımı | Çoğunda herkes aynı oyuncuyu alabilir | Bir oyuncu tek takımda |
+| Hedef | Namağlup sezon | Kupa: grup, yarı final, final |
+| Maç içi karar | Yok | Devre arası taktik ve oyuncu değişikliği |
+
+Sonuçlar: tek kişilik sürüm tek başına ayırt edici değil, bu yüzden arkadaş odası ilk sürümün merkezinde. Oyunun adı "38-0" ya da "34-0" benzeri olmamalı. Eski sezonların kadroları o oyunların cazibesinin bir parçası; sonradan eklenebilecek bir koz olarak not edildi.
 
 ## 3. Oyun akışı
 
@@ -122,7 +137,8 @@ apps/server       Node + Colyseus: odalar, eşleşme, sayaçlar, yeniden bağlan
 2. **Online doluluk.** Sekiz gerçek oyuncu bulmak ilk aylarda zor olur. Bot doldurma ve özel odalar bunun için var.
 3. **Denge.** Dört büyüklerin oyuncuları ezici olursa draft tek boyutlu kalır. Dengeli dağıtım, uyum bonusu ve mevki cezası buna karşı; binlerce simüle turnuvayla ölçülecek.
 4. **Para ödülü.** Türkiye'de bahis ve şans oyunu mevzuatı sıkı; gerçek para ya da paraya çevrilebilir ödül olmamalı.
-5. **Veri doğruluğu.** Yanlış takımda görünen oyuncu güveni hızla düşürür; yayın öncesi kadrolar ikinci bir kaynakla karşılaştırılmalı.
+5. **Ayırt edicilik.** Çekirdek döngü yaygın ve bir gecede kopyalanabiliyor (bölüm 2.1). Kalıcı fark çok oyunculu deneyimin kalitesinden gelmeli: oda kurmanın kolaylığı, kopmaya dayanıklılık, draft sırasındaki gerilim.
+6. **Veri doğruluğu.** Yanlış takımda görünen oyuncu güveni hızla düşürür; yayın öncesi kadrolar ikinci bir kaynakla karşılaştırılmalı.
 
 ## 7. Yol haritası
 
@@ -130,11 +146,14 @@ Süreler tek geliştirici ve benim desteğimle kaba tahmindir.
 
 | Faz | İçerik | Çıktı | Süre |
 |---|---|---|---|
-| 0. Veri | Kadro verisi (hazır), ayrıntılı mevki, güç formülü v1 | Sürümlü veri paketi | 1 hafta |
+| 0. Veri | Kadro verisi (hazır), oyuncu güçleri v1 | Sürümlü veri paketi | 1 hafta |
 | 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Komut satırında baştan sona oynanan turnuva | 2-3 hafta |
-| 2. Tek kişilik uygulama | Draft ekranı, saha dizilişi, maç ekranı, turnuva tablosu | TestFlight ve Android iç test sürümü, bota karşı tam oyun | 3-4 hafta |
-| 3. Online | Odalar, eşleşme, bot doldurma, özel oda, yeniden bağlanma | Sekiz kişilik online turnuva | 3-4 hafta |
-| 4. Yayın | Profil, sıralama, günlük görev, analitik, gelir modeli, mağaza hazırlığı, lisans durumu | Mağaza yayını | 2-3 hafta |
+| 2. Arkadaş odası | Uygulama ekranları ve sunucu birlikte: oda kodu, davet, 4 ya da 8 takım, bot doldurma, yeniden bağlanma | TestFlight ve Android iç test sürümü; arkadaşlarla baştan sona turnuva | 5-7 hafta |
+| 3. Tek kişilik modlar | Bota karşı (internetsiz) ve günün çarkı; aynı ekranlar ve motor kullanılır | Bota karşı tam oyun, günlük ortak sıralama | 1-2 hafta |
+| 4. Hızlı eşleşme | Açık eşleşme kuyruğu, kademeli sıralama | Tanımadığın oyuncularla 4 kişilik turnuva | 2-3 hafta |
+| 5. Yayın | Profil, analitik, gelir modeli, mağaza hazırlığı, lisans durumu | Mağaza yayını | 2-3 hafta |
+
+Sıra 24 Aralık 2026'da değişti: arkadaş odası tek kişilik sürümün önüne alındı (gerekçe bölüm 2.1). Bedeli, ilk test sürümünün sunucuyu da gerektirmesi ve bu yüzden birkaç hafta daha geç gelmesi. Geliştirme sırasında ekranlar yerel botlarla da çalışacağı için bota karşı mod Faz 3'te az ek işle çıkar.
 
 Faz 1 arayüz gerektirmediği için en hızlı öğreten adım: oyunun eğlenceli olup olmadığı, draftın dengeli olup olmadığı orada görülür.
 
@@ -146,7 +165,8 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 2. Maç: simülasyon mu, yoksa elle oynanan bir maç mı düşünüyordun? (Elle oynanan maç projeyi birkaç kat büyütür.)
 3. Teknoloji: Expo ve TypeScript uygun mu, Flutter ya da başka bir tercih var mı?
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
-5. Kapsam: önce bota karşı sürümü mağazaya çıkarıp online'ı güncellemeyle mi ekleyelim, yoksa ikisi birlikte mi çıksın?
+5. ~~Kapsam~~ Karar verildi (24 Aralık 2026): önce arkadaş odası; bota karşı ve günün çarkı ardından gelir.
+6. Oyunun adı: adaylar Kadrola, Kura, Tek Kale, Karma 11, Çevir Kur. Marka tescili ve mağaza kontrolü yapılmadı.
 
 ## Kaynaklar
 
@@ -154,4 +174,5 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 - Yabancı kuralı: [posta.com.tr](https://www.posta.com.tr/spor/tff-super-ligdeki-yabanci-kuralini-resmen-duyurdu-2995090), [sporx.com](https://www.sporx.com/tff-yabanci-oyuncu-kurali-nedir-guncel-sezonda-nasil-uygulaniyor-SXHBQ1171695SXQ)
 - Veri servisi: [sportmonks.com — fiyatlar](https://www.sportmonks.com/football-api/plans-pricing), [sportmonks.com — Süper Lig](https://sportmonks.com/football-api/super-lig-api)
 - Lisans: [fifpro.org — ticari lisans](https://www.fifpro.org/who-we-are/commercial), [fordhamiplj.org](https://fordhamiplj.org/2021/11/11/fifa-how-does-the-most-successful-sports-video-game-obtain-player-i-rights/), [freshfields.com](https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/foul-play-ibrahimovic-and-the-role-of-digital-likeness-in-sports-video-games-102gpgj)
+- 38-0 türü: [mobilegamer.biz — 38-0-0](https://mobilegamer.biz/the-uks-number-one-ios-game-38-0-0-was-built-overnight-by-an-amateur-using-claude-code/), [mobilegamer.biz — 38-0](https://mobilegamer.biz/38-0-is-the-second-amateur-made-football-drafting-game-to-break-into-the-uk-app-store-top-ten/), [38-0.online](https://38-0.online/online), [futbolle.com](https://futbolle.com/38-0)
 - Benzer draft modları: [ea.com — FC Mobile Drafts](https://www.ea.com/sports/news/drafts-deep-dive), [ea.com — Madden Draft Champions](https://www.ea.com/en-us/news/madden-nfl-25-draft-champions)
