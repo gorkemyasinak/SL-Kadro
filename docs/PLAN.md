@@ -38,7 +38,7 @@ Bu verinin sınırları:
 1. **Giriş.** Mod seç: bota karşı, hızlı online eşleşme ya da arkadaşlarla özel oda (oda kodu).
 2. **Lobi.** Sekiz koltuk dolar. Online'da 30 saniyede dolmayan koltuklara bot oturur, turnuva her zaman başlar.
 3. **Diziliş seçimi.** 4-4-2, 4-3-3, 3-5-2, 4-2-3-1 gibi 5-6 hazır dizilişten biri. Diziliş, hangi mevkiden kaç oyuncu gerektiğini belirler.
-4. **Draft.** 14 tur: 11 as, 3 yedek. Her tur 20 saniye.
+4. **Draft.** 12 turda 14 oyuncu: 11 as, 3 yedek. Her tur 20 saniye.
 5. **Kadro düzeni.** 30 saniye: ilk 11'i ve taktiği (hücum, dengeli, savunma) son kez ayarla.
 6. **Turnuva.** Grup maçları (3 maç), yarı final, final. Her tur bütün maçlar aynı anda oynanır.
 7. **Sonuç.** Kupa, sıralama, maçın oyuncusu, puan ve paylaşılabilir kadro görseli.
@@ -47,8 +47,9 @@ Bu verinin sınırları:
 
 - Her turda her menajere farklı bir kulüp düşer. O kulübün kadrosu açılır, menajer boş mevkilerinden birine uyan bir oyuncuyu seçer.
 - Aynı turda bir kulüp yalnızca bir menajere düştüğü için seçimler çakışmaz; sekiz kişi aynı anda seçer.
+- Çift seçim hakkı: her menajerin draft boyunca 2 hakkı vardır. Hakkını harcadığı turda o kulüpten iki oyuncu alır. Bir kulüpten en fazla 2 oyuncu alınabilir. Kalan tur sayısı kalan hak sayısına inince çift seçim zorunlu olur, böylece herkes 12. turda bitirir.
 - Bir oyuncu turnuvada yalnızca bir takımda olabilir. Kulübe senden önce gelen menajer yıldızı aldıysa sen kalanlardan seçersin.
-- Adalet: dağıtım tam rastgele değil, dengeli bir çizelgeyle yapılır. 14 turda her menajer 14 farklı kulüp görür; dört büyükler (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor) herkese birer kez düşer ve her menajer bazı kulüplere ilk, bazılarına geç gelir.
+- Adalet: dağıtım tam rastgele değil, dengeli bir çizelgeyle yapılır. 12 turda her menajer 12 farklı kulüp görür; dört büyükler (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor) herkese birer kez düşer ve her menajer bazı kulüplere ilk, bazılarına geç gelir.
 - Süre dolarsa sistem en uygun oyuncuyu otomatik seçer. Oyuncu bağlantıyı kaybederse yerine bot devam eder, döndüğünde takımını geri alır.
 - Strateji buradan doğar: Galatasaray sana 2. turda düştüğünde forveti mi alırsın, kaleciyi mi? Sonraki kulüplerde iyi kaleci çıkacak mı?
 
@@ -58,7 +59,7 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 
 - Her oyuncunun 1-99 arası bir gücü ve asıl mevkisi olur.
 - Oyuncu mevkisinin dışında oynarsa ceza alır.
-- Uyum bonusu: aynı ülkeden yan yana oynayanlar küçük bonus getirir. Kulüp çarkında her oyuncu farklı kulüpten geldiği için aynı kulüp bonusu olamaz. Havuzun yarısı Türk olduğundan bu bonus, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
+- Uyum bonusu: aynı ülkeden ya da aynı kulüpten yan yana oynayanlar küçük bonus getirir. Aynı kulüp bonusu yalnızca çift seçimle alınan ikililerde oluşur. Havuzun yarısı Türk olduğundan milliyet bonusu, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
 - Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum.
 
 ### 3.4 Maç
@@ -80,6 +81,10 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 | Kopma | Oyun kaldığı yerden sürer | Bot devralır, oyuncu geri dönebilir |
 
 Arkadaşlarla özel oda bence en önemli online özellik: sekiz kişilik rastgele lobi doldurmak yeni bir oyunda zordur, arkadaş grubu ise kendi lobisini getirir.
+
+### 3.6 Arayüz taslağı
+
+Yedi ekranlık ilk taslak (ana ekran, lobi, kulüp çarkı, kadro, maç, turnuva, sonuç) tasarım tuvalinde: https://claude.ai/artifact/MWywMvPwv9vbzzCr61VMPP (bağlantı yalnızca hesap sahibine açıktır). Taslaktaki oyuncu güçleri, puanlar ve skorlar örnek değerlerdir.
 
 ## 4. Teknik mimari
 
@@ -137,7 +142,7 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 
 ## 8. Senden beklenen kararlar
 
-1. ~~Draft biçimi~~ Karar verildi (24 Aralık 2026): kulüp çarkı.
+1. ~~Draft biçimi~~ Karar verildi (24 Aralık 2026): kulüp çarkı, 2 çift seçim hakkıyla (kulüp başına en fazla 2 oyuncu, 12 tur).
 2. Maç: simülasyon mu, yoksa elle oynanan bir maç mı düşünüyordun? (Elle oynanan maç projeyi birkaç kat büyütür.)
 3. Teknoloji: Expo ve TypeScript uygun mu, Flutter ya da başka bir tercih var mı?
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
