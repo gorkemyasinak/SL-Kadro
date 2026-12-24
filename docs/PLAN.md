@@ -1,4 +1,4 @@
-# SL Kadro — oyun planı
+# Kadrola — oyun planı
 
 24 Aralık 2026 · taslak v1
 
@@ -118,6 +118,14 @@ apps/server       Node + Colyseus: odalar, eşleşme, sayaçlar, yeniden bağlan
 - **Veri paketi:** kadro ve güç verisi uygulamaya gömülmez, sürüm numaralı paket olarak sunucudan iner. Transfer dönemi güncellemesi mağaza onayı beklemeden yayınlanır ve isimler gerektiğinde tek yerden değiştirilebilir.
 - **Derleme:** iOS için Apple Developer hesabı (yılda 99 dolar), Android için Google Play hesabı (bir kerelik 25 dolar). iOS derlemesi Expo'nun bulut servisiyle (EAS) yapılır, Mac şart değil.
 
+### 4.1 Kim ne yapacak
+
+Proje sahibi kod yazmıyor; bütün kodu Claude yazar. Bu, bazı seçimleri değiştirir:
+
+- **Sunucu bakım gerektirmemeli.** Kendi yönettiğimiz bir sunucu yerine, güncellemeyi ve ölçeklemeyi kendisi yapan yönetilen bir servis seçilecek. Adaylar Faz 2 başında güncel belgeleriyle karşılaştırılacak; motor bu seçimden bağımsız yazılır.
+- **Denemek için kurulum gerekmemeli.** İlk prototipler telefonda bir bağlantıdan açılacak; komut satırı ya da geliştirici aracı gerekmeyecek. Mağaza öncesi sürümler TestFlight ve Android iç test bağlantısıyla dağıtılacak.
+- **Proje sahibinin işleri:** oyunu deneyip geri bildirim vermek, tasarım ve kural kararları, arkadaşlarla test, hesaplar (Apple Developer, Google Play, Expo, sunucu servisi) ve ödemeleri, lisans için avukat ve FIFPRO görüşmesi.
+
 ## 5. Veri ve oyuncu güçleri
 
 - **Kadro kaynağı.** Prototip için eldeki Wikipedia verisi yeterli. Yayın için ücretli bir veri servisi daha doğru olur: Sportmonks'un aylık 29 avroluk giriş paketi Süper Lig kadrolarını (mevki, forma numarası, sezon istatistikleri) içeriyor. Oyunda kullanım koşullarını servisin sözleşmesinden doğrulamak gerekiyor; bunu henüz yapmadım.
@@ -142,12 +150,12 @@ apps/server       Node + Colyseus: odalar, eşleşme, sayaçlar, yeniden bağlan
 
 ## 7. Yol haritası
 
-Süreler tek geliştirici ve benim desteğimle kaba tahmindir.
+Süreler kaba tahmindir. Kodu Claude yazdığı için asıl belirleyici, proje sahibinin deneme, geri bildirim ve hesap açma hızı olacak.
 
 | Faz | İçerik | Çıktı | Süre |
 |---|---|---|---|
 | 0. Veri | Kadro verisi (hazır), oyuncu güçleri v1 | Sürümlü veri paketi | 1 hafta |
-| 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Komut satırında baştan sona oynanan turnuva | 2-3 hafta |
+| 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Telefonda bir bağlantıdan açılan, bota karşı oynanabilir sade prototip | 2-3 hafta |
 | 2. Arkadaş odası | Uygulama ekranları ve sunucu birlikte: oda kodu, davet, 4 ya da 8 takım, bot doldurma, yeniden bağlanma | TestFlight ve Android iç test sürümü; arkadaşlarla baştan sona turnuva | 5-7 hafta |
 | 3. Tek kişilik modlar | Bota karşı (internetsiz) ve günün çarkı; aynı ekranlar ve motor kullanılır | Bota karşı tam oyun, günlük ortak sıralama | 1-2 hafta |
 | 4. Hızlı eşleşme | Açık eşleşme kuyruğu, kademeli sıralama | Tanımadığın oyuncularla 4 kişilik turnuva | 2-3 hafta |
@@ -162,11 +170,11 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 ## 8. Senden beklenen kararlar
 
 1. ~~Draft biçimi~~ Karar verildi (24 Aralık 2026): kulüp çarkı, 2 çift seçim hakkıyla (kulüp başına en fazla 2 oyuncu, 12 tur).
-2. Maç: simülasyon mu, yoksa elle oynanan bir maç mı düşünüyordun? (Elle oynanan maç projeyi birkaç kat büyütür.)
-3. Teknoloji: Expo ve TypeScript uygun mu, Flutter ya da başka bir tercih var mı?
+2. ~~Maç~~ Karar verildi (24 Aralık 2026): simülasyon.
+3. ~~Teknoloji~~ Karar verildi (24 Aralık 2026): uygulama ve motor için Expo ve TypeScript. Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4).
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
 5. ~~Kapsam~~ Karar verildi (24 Aralık 2026): önce arkadaş odası; bota karşı ve günün çarkı ardından gelir.
-6. Oyunun adı: adaylar Kadrola, Kura, Tek Kale, Karma 11, Çevir Kur. Marka tescili ve mağaza kontrolü yapılmadı.
+6. ~~Oyunun adı~~ Karar verildi (24 Aralık 2026): Kadrola. Marka tescili, mağaza adı ve alan adı kontrolü henüz yapılmadı.
 
 ## Kaynaklar
 
