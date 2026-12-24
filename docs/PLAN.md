@@ -58,7 +58,7 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 
 - Her oyuncunun 1-99 arası bir gücü ve asıl mevkisi olur.
 - Oyuncu mevkisinin dışında oynarsa ceza alır.
-- Uyum bonusu: aynı kulüpten ya da aynı ülkeden yan yana oynayanlar küçük bonus getirir. Bu, yalnızca en yüksek güçlü oyuncuyu almak yerine kadro kurmayı ödüllendirir.
+- Uyum bonusu: aynı ülkeden yan yana oynayanlar küçük bonus getirir. Kulüp çarkında her oyuncu farklı kulüpten geldiği için aynı kulüp bonusu olamaz. Havuzun yarısı Türk olduğundan bu bonus, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
 - Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum.
 
 ### 3.4 Maç
@@ -137,7 +137,7 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 
 ## 8. Senden beklenen kararlar
 
-1. Draft biçimi: kulüp çarkı mı, yoksa klasik sırayla seçim ya da paket açma mı?
+1. ~~Draft biçimi~~ Karar verildi (24 Aralık 2026): kulüp çarkı.
 2. Maç: simülasyon mu, yoksa elle oynanan bir maç mı düşünüyordun? (Elle oynanan maç projeyi birkaç kat büyütür.)
 3. Teknoloji: Expo ve TypeScript uygun mu, Flutter ya da başka bir tercih var mı?
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
