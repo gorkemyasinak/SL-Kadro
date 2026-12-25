@@ -1,10 +1,10 @@
 # Kadrola — oyun planı
 
-24 Aralık 2026 · taslak v1
+25 Aralık 2026 · taslak v2
 
 ## 1. Özet
 
-Sekiz menajer (insan ya da bot) 2026-27 Süper Lig kadrolarından oyuncu seçerek kendi takımını kurar, ardından bu sekiz takım kısa bir turnuva oynar. Maçlar oynanmaz, simüle edilir; oyuncunun işi doğru kadroyu kurmak ve maç içinde birkaç taktik karar vermektir. Bir oturum 12-15 dakika sürer.
+Sekiz menajer (insan ya da bot) 2026-27 Süper Lig kadrolarından oyuncu seçerek kendi takımını kurar, ardından bu sekiz takım kısa bir turnuva oynar. Maçlar oynanmaz, simüle edilir; oyuncunun işi doğru kadroyu kurmak ve devre arasında taktiğini seçmektir. Sekiz takımlı bir gece yaklaşık 13 dakika sürer.
 
 Önerdiğim ana kararlar:
 
@@ -12,8 +12,8 @@ Sekiz menajer (insan ya da bot) 2026-27 Süper Lig kadrolarından oyuncu seçere
 |---|---|---|
 | Konumlandırma | Arkadaşlarla draft turnuvası: aynı çarktan oyuncu kapışıp karşı karşıya oynamak | Tek kişilik "çark çevir, kadro kur, simüle et" oyunları çok ve kolay kopyalanıyor (bölüm 2.1); bizi ayıran çok oyunculu taraf |
 | Seçim (draft) biçimi | Kulüp çarkı: her turda sana bir kulüp düşer, o kulübün kadrosundan bir oyuncu alırsın | "Kadrolardan seçme" fikrinin en doğal hali; sekiz kişi aynı anda seçer, kimse sıra beklemez |
-| Turnuva | 4'erli iki grup, ardından yarı final ve final | Herkes en az 3 maç oynar; tek maçta elenip çıkma olmaz |
-| Maç | 60-90 saniyelik simülasyon, devre arasında taktik ve oyuncu değişikliği | Mobilde kısa oturum; online tarafı hafif ve hileye kapalı |
+| Turnuva | 4'erli iki grup, ardından yarı final ve final; elenenler sıralama maçları oynar | Herkes 5 maç oynar, kimse erken elenip çıkmaz |
+| Maç | 60-90 saniyelik simülasyon, devre arasında tek karar: taktik | Mobilde kısa oturum; online tarafı hafif ve hileye kapalı |
 | Teknoloji | Expo (React Native) + TypeScript, Node sunucu, Postgres | Maç motoru tek dilde yazılır, hem telefonda (bota karşı) hem sunucuda (online) çalışır |
 | Gerçek isimler | Prototipte isim var, logo ve fotoğraf yok; ticari yayından önce lisans ve hukuk görüşü | En büyük risk burada, bkz. bölüm 6 |
 
@@ -42,7 +42,7 @@ Haziran 2026'da 38-0.app adlı web oyunu (NBA için yapılmış 82-0.com'dan esi
 | Oyuncu havuzu | Tüm zamanlar, efsaneler dahil | Yalnızca 2026-27 sezonu |
 | Oyuncu paylaşımı | Çoğunda herkes aynı oyuncuyu alabilir | Bir oyuncu tek takımda |
 | Hedef | Namağlup sezon | Kupa: grup, yarı final, final |
-| Maç içi karar | Yok | Devre arası taktik ve oyuncu değişikliği |
+| Maç içi karar | Yok | Devre arası taktik kararı |
 
 Sonuçlar: tek kişilik sürüm tek başına ayırt edici değil, bu yüzden arkadaş odası ilk sürümün merkezinde. Oyunun adı "38-0" ya da "34-0" benzeri olmamalı. Eski sezonların kadroları o oyunların cazibesinin bir parçası; sonradan eklenebilecek bir koz olarak not edildi.
 
@@ -53,18 +53,18 @@ Sonuçlar: tek kişilik sürüm tek başına ayırt edici değil, bu yüzden ark
 1. **Giriş.** Mod seç: bota karşı, hızlı online eşleşme ya da arkadaşlarla özel oda (oda kodu).
 2. **Lobi.** Sekiz koltuk dolar. Online'da 30 saniyede dolmayan koltuklara bot oturur, turnuva her zaman başlar.
 3. **Diziliş seçimi.** 4-4-2, 4-3-3, 3-5-2, 4-2-3-1 gibi 5-6 hazır dizilişten biri. Diziliş, hangi mevkiden kaç oyuncu gerektiğini belirler.
-4. **Draft.** 12 turda 14 oyuncu: 11 as, 3 yedek. Her tur 20 saniye.
-5. **Kadro düzeni.** 30 saniye: ilk 11'i ve taktiği (hücum, dengeli, savunma) son kez ayarla.
-6. **Turnuva.** Grup maçları (3 maç), yarı final, final. Her tur bütün maçlar aynı anda oynanır.
+4. **Draft.** 10 turda 11 oyuncu. Yedek yok. Her tur 20 saniye.
+5. **Kadro düzeni.** 30 saniye: oyuncuların dizilişteki yerini ve taktiği (hücum, dengeli, savunma) son kez ayarla.
+6. **Turnuva.** Grup maçları (3 maç), ardından yarı final ve final ya da sıralama maçları. Her tur bütün maçlar aynı anda oynanır.
 7. **Sonuç.** Kupa, sıralama, maçın oyuncusu, puan ve paylaşılabilir kadro görseli.
 
 ### 3.2 Draft: kulüp çarkı
 
 - Her turda her menajere farklı bir kulüp düşer. O kulübün kadrosu açılır, menajer boş mevkilerinden birine uyan bir oyuncuyu seçer.
 - Aynı turda bir kulüp yalnızca bir menajere düştüğü için seçimler çakışmaz; sekiz kişi aynı anda seçer.
-- Çift seçim hakkı: her menajerin draft boyunca 2 hakkı vardır. Hakkını harcadığı turda o kulüpten iki oyuncu alır. Bir kulüpten en fazla 2 oyuncu alınabilir. Kalan tur sayısı kalan hak sayısına inince çift seçim zorunlu olur, böylece herkes 12. turda bitirir.
+- Çift seçim hakkı: her menajerin draft boyunca tek hakkı vardır. Hakkını harcadığı turda o kulüpten iki oyuncu alır; yani takımda yalnızca bir kulüpten iki oyuncu bulunabilir. Hak son tura kadar kullanılmadıysa son turda çift seçim zorunlu olur, böylece herkes 10. turda 11 oyuncuyla bitirir.
 - Bir oyuncu turnuvada yalnızca bir takımda olabilir. Kulübe senden önce gelen menajer yıldızı aldıysa sen kalanlardan seçersin.
-- Adalet: dağıtım tam rastgele değil, dengeli bir çizelgeyle yapılır. 12 turda her menajer 12 farklı kulüp görür; dört büyükler (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor) herkese birer kez düşer ve her menajer bazı kulüplere ilk, bazılarına geç gelir.
+- Adalet: dağıtım tam rastgele değil, dengeli bir çizelgeyle yapılır. 10 turda her menajer 10 farklı kulüp görür; dört büyükler (Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor) herkese birer kez düşer ve her menajer bazı kulüplere ilk, bazılarına geç gelir.
 - Süre dolarsa sistem en uygun oyuncuyu otomatik seçer. Oyuncu bağlantıyı kaybederse yerine bot devam eder, döndüğünde takımını geri alır.
 - Strateji buradan doğar: Galatasaray sana 2. turda düştüğünde forveti mi alırsın, kaleciyi mi? Sonraki kulüplerde iyi kaleci çıkacak mı?
 
@@ -74,13 +74,13 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 
 - Her oyuncunun 1-99 arası bir gücü ve asıl mevkisi olur.
 - Oyuncu mevkisinin dışında oynarsa ceza alır.
-- Uyum bonusu: aynı ülkeden ya da aynı kulüpten yan yana oynayanlar küçük bonus getirir. Aynı kulüp bonusu yalnızca çift seçimle alınan ikililerde oluşur. Havuzun yarısı Türk olduğundan milliyet bonusu, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
+- Uyum bonusu: aynı ülkeden ya da aynı kulüpten yan yana oynayanlar küçük bonus getirir. Aynı kulüp bonusu yalnızca çift seçimle alınan tek ikilide oluşur. Havuzun yarısı Türk olduğundan milliyet bonusu, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
 - Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum.
 
 ### 3.4 Maç
 
-- Maç altı adet 15 dakikalık dilime bölünür. Her dilimde iki takımın hat güçleri, dizilişleri ve taktikleri gol beklentisini belirler; olaylar (gol, kaçan pozisyon, kart, sakatlık) buna göre üretilir.
-- Ekranda canlı skor ve kısa anlatım akar. Devre arasında 10 saniyelik karar penceresi açılır: taktik değiştir, oyuncu değiştir.
+- Maç altı adet 15 dakikalık dilime bölünür. Her dilimde iki takımın hat güçleri, dizilişleri ve taktikleri gol beklentisini belirler; olaylar (gol, kaçan pozisyon, sarı kart) buna göre üretilir. Sakatlık ve sonraki maça taşınan ceza yoktur.
+- Ekranda canlı skor ve kısa anlatım akar. Devre arasında 10 saniyelik karar penceresi açılır ve tek karar taktiktir. Oyuncu değişikliği yoktur: bu kadar kısa bir maçta düşünmeye vakit kalmaz.
 - Eleme maçları berabere biterse doğrudan penaltılar.
 - Aynı başlangıç değeri (seed) her zaman aynı maçı üretir. Online'da maçı sunucu oynatır, telefon yalnızca gösterir; hile yolu kapanır, tekrar izleme ve hata ayıklama kolaylaşır.
 - Hedef dengeler: maç başına ortalama 2,6-2,9 gol; güçlü takımın kazanma oranı %55-65 (sürprize yer kalmalı).
@@ -97,7 +97,19 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 
 Arkadaşlarla özel oda bence en önemli online özellik: sekiz kişilik rastgele lobi doldurmak yeni bir oyunda zordur, arkadaş grubu ise kendi lobisini getirir.
 
-### 3.6 Arayüz taslağı
+### 3.6 Arkadaş odası kuralları
+
+- **Oda.** 2 ile 8 kişi arası. Kurucu 4 ya da 8 takım seçer ve turnuvayı başlatır. Boş koltuklara bot oturur. Turnuva başladıktan sonra yeni kişi katılamaz.
+- **Gruplar.** İnsanlar gruplara eşit dağıtılır; örneğin 4 arkadaş ve 4 botla her grupta 2 arkadaş olur.
+- **Kimse erken elenmez.** 8 takımda gruptan çıkamayanlar 5-8'incilik için oynar, yarı finali kaybedenler üçüncülük maçı yapar; herkes 5 maç oynar ve turnuva 1'den 8'e sıralamayla biter. 4 takımda herkes herkesle oynar, ardından final ve üçüncülük maçı gelir; herkes 4 maç oynar.
+- **Beraberlik.** Grup maçı berabere bitebilir. Eleme ve sıralama maçlarında uzatma yok, doğrudan penaltılar. Grupta eşitlik sırası: puan, averaj, atılan gol, aralarındaki maç, kura.
+- **Kopma.** Bağlantısı kopan oyuncunun yerine bot geçer; oyuncu döndüğünde takımını geri alır.
+- **Atışma.** Serbest yazışma yok, tek dokunuşla gönderilen hazır tepkiler var. Serbest sohbet küfür ve şikâyet denetimi gerektirir.
+- **Rövanş.** Turnuva bitince aynı odada yeni çark başlatılabilir. Oda gecenin skorunu tutar: kim kaç kupa aldı.
+- **Süre.** 8 takımlı bir gece yaklaşık 13 dakika: draft 3,5, kadro düzeni yarım, maçlar 9 dakika.
+- **İlk sürümde yok:** seyirci modu.
+
+### 3.7 Arayüz taslağı
 
 Yedi ekranlık ilk taslak (ana ekran, lobi, kulüp çarkı, kadro, maç, turnuva, sonuç) tasarım tuvalinde: https://claude.ai/artifact/MWywMvPwv9vbzzCr61VMPP (bağlantı yalnızca hesap sahibine açıktır). Taslaktaki oyuncu güçleri, puanlar ve skorlar örnek değerlerdir.
 
@@ -169,7 +181,8 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 
 ## 8. Senden beklenen kararlar
 
-1. ~~Draft biçimi~~ Karar verildi (24 Aralık 2026): kulüp çarkı, 2 çift seçim hakkıyla (kulüp başına en fazla 2 oyuncu, 12 tur).
+1. ~~Draft biçimi~~ Karar verildi (25 Aralık 2026): kulüp çarkı, 11 oyuncu ve 10 tur, tek çift seçim hakkı. Yedek ve oyuncu değişikliği yok.
+7. ~~Arkadaş odası kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.6.
 2. ~~Maç~~ Karar verildi (24 Aralık 2026): simülasyon.
 3. ~~Teknoloji~~ Karar verildi (24 Aralık 2026): uygulama ve motor için Expo ve TypeScript. Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4).
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
