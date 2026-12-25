@@ -72,7 +72,7 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 
 ### 3.3 Takım gücü
 
-- Her oyuncunun 1-99 arası bir gücü ve asıl mevkisi olur.
+- Her oyuncunun 1-99 arası tek bir gücü ve asıl mevkisi olur. Oyuncuya sayı değil 1-5 nokta gösterilir (bölüm 5).
 - Oyuncu mevkisinin dışında oynarsa ceza alır.
 - Uyum bonusu: aynı ülkeden ya da aynı kulüpten yan yana oynayanlar küçük bonus getirir. Aynı kulüp bonusu yalnızca çift seçimle alınan tek ikilide oluşur. Havuzun yarısı Türk olduğundan milliyet bonusu, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
 - Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum.
@@ -141,9 +141,14 @@ Proje sahibi kod yazmıyor; bütün kodu Claude yazar. Bu, bazı seçimleri değ
 ## 5. Veri ve oyuncu güçleri
 
 - **Kadro kaynağı.** Prototip için eldeki Wikipedia verisi yeterli. Yayın için ücretli bir veri servisi daha doğru olur: Sportmonks'un aylık 29 avroluk giriş paketi Süper Lig kadrolarını (mevki, forma numarası, sezon istatistikleri) içeriyor. Oyunda kullanım koşullarını servisin sözleşmesinden doğrulamak gerekiyor; bunu henüz yapmadım.
-- **Güçler.** Hazır bir kaynak yok ve EA gibi oyunların değerleri kopyalanamaz. Önerim: maç istatistiklerinden (süre, gol, asist, kaleci için kurtarış) ve yaştan bir başlangıç formülü, üstüne ilk 100-150 oyuncu için elle düzeltme. Değerler tartışma yaratacak; bu aynı zamanda oyunun konuşulmasını sağlar.
-- **Ayrıntılı mevki.** Dört kategoriden sağ bek, stoper, ön libero, kanat gibi 10-11 mevkiye geçmek gerek; bu da veri servisinden ya da elle girilerek gelir.
-- **Güncelleme takvimi.** Ocak-Şubat 2027 transfer dönemi sonunda bir güncelleme, sezon sonunda 2027-28 paketi.
+- **Güçler (karar, 25 Aralık 2026).**
+  - Her oyuncunun tek bir gücü olur (1-99). Hız, şut, pas gibi ayrı özellikler yok.
+  - Oyuncu sayıyı görmez, 1-5 nokta görür. Kabaca dağılım: 5 nokta yaklaşık 15 oyuncu, 4 nokta 60, 3 nokta 180, gerisi 1-2 nokta. Aynı seviyedeki oyuncuları ayırt etmek futbol bilgisine kalır.
+  - İlk liste Claude tarafından hazırlanır, proje sahibi dört büyükleri ve tuttuğu takımı gözden geçirir. Sınır: Claude'un bilgisi 2026 ortasına kadar; bu sezonun formunu ve yaz transferlerinin yeni takımlarındaki performansını yansıtmaz.
+  - Yayından önce güçler ücretli veri servisinin maç istatistikleriyle gerçek performansa göre ayarlanır. EA gibi oyunların değerleri kopyalanmaz.
+- **Mevki.** İlk sürümde dört kategori kalır (kaleci, defans, orta saha, forvet). Wikipedia'daki bariz mevki hataları ilk güç listesiyle birlikte düzeltilir.
+- **Sonrası için fikir.** Her Süper Lig haftasından sonra o hafta parlayan oyunculara geçici "formda" işareti. Oyunu gerçek sezona bağlar; ilk sürümde yok.
+- **Güncelleme takvimi.** Her transfer dönemi sonunda bir güncelleme (ilki Ocak-Şubat 2027), hatalar arada düzeltilir; sezon sonunda 2027-28 paketi.
 
 ## 6. Riskler
 
@@ -166,7 +171,7 @@ Süreler kaba tahmindir. Kodu Claude yazdığı için asıl belirleyici, proje s
 
 | Faz | İçerik | Çıktı | Süre |
 |---|---|---|---|
-| 0. Veri | Kadro verisi (hazır), oyuncu güçleri v1 | Sürümlü veri paketi | 1 hafta |
+| 0. Veri | Kadro verisi (hazır), oyuncu güçlerinin ilk listesi ve proje sahibinin gözden geçirmesi | Sürümlü veri paketi | 1 hafta |
 | 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Telefonda bir bağlantıdan açılan, bota karşı oynanabilir sade prototip | 2-3 hafta |
 | 2. Arkadaş odası | Uygulama ekranları ve sunucu birlikte: oda kodu, davet, 4 ya da 8 takım, bot doldurma, yeniden bağlanma | TestFlight ve Android iç test sürümü; arkadaşlarla baştan sona turnuva | 5-7 hafta |
 | 3. Tek kişilik modlar | Bota karşı (internetsiz) ve günün çarkı; aynı ekranlar ve motor kullanılır | Bota karşı tam oyun, günlük ortak sıralama | 1-2 hafta |
