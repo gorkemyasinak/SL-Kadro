@@ -75,15 +75,33 @@ Sonradan eklenebilecek çeşitler: yabancı sınırlı mod (ilk 11'de en fazla 6
 - Her oyuncunun 1-99 arası tek bir gücü ve asıl mevkisi olur. Oyuncuya sayı değil 1-5 nokta gösterilir (bölüm 5).
 - Oyuncu mevkisinin dışında oynarsa ceza alır.
 - Uyum bonusu: aynı ülkeden ya da aynı kulüpten yan yana oynayanlar küçük bonus getirir. Aynı kulüp bonusu yalnızca çift seçimle alınan tek ikilide oluşur. Havuzun yarısı Türk olduğundan milliyet bonusu, biraz daha düşük güçlü yerli oyuncuyu seçmeyi anlamlı kılar.
-- Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum.
+- Takımın dört hat gücü çıkar: kale, savunma, orta saha, hücum. Bir hatta ne kadar çok oyuncu varsa o hat o kadar güçlü olur; diziliş seçimi bu yüzden önemlidir.
 
 ### 3.4 Maç
 
-- Maç altı adet 15 dakikalık dilime bölünür. Her dilimde iki takımın hat güçleri, dizilişleri ve taktikleri gol beklentisini belirler; olaylar (gol, kaçan pozisyon, sarı kart) buna göre üretilir. Sakatlık ve sonraki maça taşınan ceza yoktur.
-- Ekranda canlı skor ve kısa anlatım akar. Devre arasında 10 saniyelik karar penceresi açılır ve tek karar taktiktir. Oyuncu değişikliği yoktur: bu kadar kısa bir maçta düşünmeye vakit kalmaz.
-- Eleme maçları berabere biterse doğrudan penaltılar.
-- Aynı başlangıç değeri (seed) her zaman aynı maçı üretir. Online'da maçı sunucu oynatır, telefon yalnızca gösterir; hile yolu kapanır, tekrar izleme ve hata ayıklama kolaylaşır.
-- Hedef dengeler: maç başına ortalama 2,6-2,9 gol; güçlü takımın kazanma oranı %55-65 (sürprize yer kalmalı).
+Karar verildi (25 Aralık 2026).
+
+**Sonuç nasıl çıkar**
+
+- Orta sahası güçlü olan takım daha çok pozisyon bulur.
+- Her pozisyonda hücum, rakibin savunması ve kalecisiyle karşılaşır; fark ne kadar lehteyse gol ihtimali o kadar artar.
+- Şans payı hedefi: kadrosu belirgin biçimde daha iyi olan takım üç maçtan ikisini kazanır. Başlangıç değeridir; prototipte binlerce maçla ölçülüp oynayarak ayarlanacak. Maç başına ortalama 2,6-2,9 gol hedeflenir.
+- Ev sahibi avantajı yok; turnuva tarafsız sahada.
+
+**Oyuncunun kararları**
+
+- Diziliş (drafttan önce): bir hatta ne kadar çok oyuncu varsa o hat o kadar güçlüdür. 3-5-2 çok pozisyon bulur, 4-3-3 pozisyonları daha iyi gole çevirir, 4-4-2 dengelidir.
+- Taktik (maçtan önce ve devre arasında): hücum iki takıma da daha çok pozisyon, savunma iki takıma da daha az pozisyon verir; dengeli değişiklik yapmaz. Taktikler arasında gizli bir üstünlük sistemi yoktur, seçim yalnızca risk ayarıdır.
+- Oyuncu değişikliği yoktur.
+
+**Gösterim**
+
+- Yaklaşık 75 saniye: ilk yarı 30, devre arası 10, ikinci yarı 30, sonuç 5 saniye.
+- Goller, asistler, önemli kurtarışlar ve sarı kartlar oyuncu adlarıyla akar. Sarı kartın oyuna etkisi yoktur. Kırmızı kart, sakatlık ve sonraki maça taşınan ceza yoktur.
+- Eleme ve sıralama maçları berabere biterse beşer penaltı, eşitlik sürerse seri atışlar; kaleci ve atıcıların gücü biraz etkiler. 10-15 saniyede gösterilir.
+- Her maçın sonunda sonucu açıklayan tek cümle gösterilir (örnek: "Orta sahada üstündün ama rakibin kalecisi maçı çevirdi").
+
+**Teknik not:** aynı başlangıç değeri (seed) her zaman aynı maçı üretir. Online'da maçı sunucu oynatır, telefon yalnızca gösterir; hile yolu kapanır.
 
 ### 3.5 Bota karşı ve online
 
@@ -188,6 +206,8 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 
 1. ~~Draft biçimi~~ Karar verildi (25 Aralık 2026): kulüp çarkı, 11 oyuncu ve 10 tur, tek çift seçim hakkı. Yedek ve oyuncu değişikliği yok.
 7. ~~Arkadaş odası kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.6.
+8. ~~Oyuncu güçleri~~ Karar verildi (25 Aralık 2026): bölüm 5.
+9. ~~Maç kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.4.
 2. ~~Maç~~ Karar verildi (24 Aralık 2026): simülasyon.
 3. ~~Teknoloji~~ Karar verildi (24 Aralık 2026): uygulama ve motor için Expo ve TypeScript. Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4).
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
