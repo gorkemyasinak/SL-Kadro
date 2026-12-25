@@ -127,7 +127,34 @@ Arkadaşlarla özel oda bence en önemli online özellik: sekiz kişilik rastgel
 - **Süre.** 8 takımlı bir gece yaklaşık 13 dakika: draft 3,5, kadro düzeni yarım, maçlar 9 dakika.
 - **İlk sürümde yok:** seyirci modu.
 
-### 3.7 Arayüz taslağı
+### 3.7 Geri dönme nedeni
+
+Karar verildi (25 Aralık 2026). İki kaynak var: arkadaşlar arasındaki rekabetin kaydı ve hızlı eşleşme sonuçlarından doğan sıralama.
+
+**Arkadaş tarafı**
+
+- Takım kimliği: ilk açılışta takım adı ve renk seçilir, üyelik istenmez. Tabloda ve maçta bu ad görünür.
+- Ekip: birlikte oynanan grup kaydedilir, tek dokunuşla aynı ekiple yeni turnuva açılır. Ekibin ezeli tablosu (kim kaç kupa aldı, kim kaç kez sonuncu oldu) ve ikili rekabet kaydı tutulur.
+- Davet bildirimi: bir arkadaş oda açtığında bildirim gelir. Başka bildirim varsayılan olarak kapalıdır.
+- Paylaşım: kadro kartı ve ekip tablosu tek dokunuşla paylaşılır.
+
+**Hızlı eşleşme tarafı**
+
+- Kademe: hızlı eşleşmede turnuvayı kaçıncı bitirdiğine göre puan kazanılır ya da kaybedilir; puan kademeyi belirler. Kademe adlarında lig markaları kullanılmaz.
+- Genel sıralama: en iyiler listesi, oyuncunun kendi sırası ve arkadaşlarının sırası.
+- Arkadaş odası sonuçları kademe puanını etkilemez; aksi halde arkadaşlar birbirine puan kazandırabilir.
+- Botlar eşleşmede de bot olarak etiketlenir.
+
+**Ortak**
+
+- Turnuva geçmişi: arkadaş odası ve hızlı eşleşme turnuvalarının hepsi profilde görünür (tarih, sıra, kadro).
+- Profil istatistikleri: kupalar, en çok seçilen oyuncu, en çok gol atan oyuncu.
+- Rozetler: "Dört büyüksüz şampiyon", "Yalnızca yerlilerle kupa", "Namağlup kupa" gibi kendine zorluk koyduran hedefler.
+- Hesap bağlama: misafir başlanır; kayıtlar kaybolmasın diye sonradan Apple ya da Google hesabına bağlanır.
+
+**Yapılmayacaklar:** enerji ya da can sistemi, kart toplama ve sandık açma, güç satan öğeler.
+
+### 3.8 Arayüz taslağı
 
 Yedi ekranlık ilk taslak (ana ekran, lobi, kulüp çarkı, kadro, maç, turnuva, sonuç) tasarım tuvalinde: https://claude.ai/artifact/MWywMvPwv9vbzzCr61VMPP (bağlantı yalnızca hesap sahibine açıktır). Taslaktaki oyuncu güçleri, puanlar ve skorlar örnek değerlerdir.
 
@@ -192,11 +219,13 @@ Süreler kaba tahmindir. Kodu Claude yazdığı için asıl belirleyici, proje s
 | 0. Veri | Kadro verisi (hazır), oyuncu güçlerinin ilk listesi ve proje sahibinin gözden geçirmesi | Sürümlü veri paketi | 1 hafta |
 | 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Telefonda bir bağlantıdan açılan, bota karşı oynanabilir sade prototip | 2-3 hafta |
 | 2. Arkadaş odası | Uygulama ekranları ve sunucu birlikte: oda kodu, davet, 4 ya da 8 takım, bot doldurma, yeniden bağlanma | TestFlight ve Android iç test sürümü; arkadaşlarla baştan sona turnuva | 5-7 hafta |
-| 3. Tek kişilik modlar | Bota karşı (internetsiz) ve günün çarkı; aynı ekranlar ve motor kullanılır | Bota karşı tam oyun, günlük ortak sıralama | 1-2 hafta |
-| 4. Hızlı eşleşme | Açık eşleşme kuyruğu, kademeli sıralama | Tanımadığın oyuncularla 4 kişilik turnuva | 2-3 hafta |
+| 3. Hızlı eşleşme ve kademe | Açık eşleşme kuyruğu (4 kişi, boş koltuğa bot), kademe puanı, genel sıralama, turnuva geçmişi | Tanımadığın oyuncularla turnuva ve sıralama | 2-3 hafta |
+| 4. Tek kişilik modlar | Bota karşı (internetsiz) ve günün çarkı; aynı ekranlar ve motor kullanılır | Bota karşı tam oyun, günlük ortak sıralama | 1-2 hafta |
 | 5. Yayın | Profil, analitik, gelir modeli, mağaza hazırlığı, lisans durumu | Mağaza yayını | 2-3 hafta |
 
-Sıra 24 Aralık 2026'da değişti: arkadaş odası tek kişilik sürümün önüne alındı (gerekçe bölüm 2.1). Bedeli, ilk test sürümünün sunucuyu da gerektirmesi ve bu yüzden birkaç hafta daha geç gelmesi. Geliştirme sırasında ekranlar yerel botlarla da çalışacağı için bota karşı mod Faz 3'te az ek işle çıkar.
+İlk test sürümü yalnızca arkadaş odasını içerir; mağazaya çıkan ilk sürümde hızlı eşleşme de bulunur, çünkü oyunu tek başına indiren biri arkadaşlarını beklemeden oynayabilmelidir (25 Aralık 2026).
+
+Sıra 24 Aralık 2026'da değişti: arkadaş odası tek kişilik sürümün önüne alındı (gerekçe bölüm 2.1). Bedeli, ilk test sürümünün sunucuyu da gerektirmesi ve bu yüzden birkaç hafta daha geç gelmesi. Geliştirme sırasında ekranlar yerel botlarla da çalışacağı için bota karşı mod Faz 4'te az ek işle çıkar.
 
 Faz 1 arayüz gerektirmediği için en hızlı öğreten adım: oyunun eğlenceli olup olmadığı, draftın dengeli olup olmadığı orada görülür.
 
@@ -208,6 +237,7 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 7. ~~Arkadaş odası kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.6.
 8. ~~Oyuncu güçleri~~ Karar verildi (25 Aralık 2026): bölüm 5.
 9. ~~Maç kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.4.
+10. ~~Geri dönme nedeni~~ Karar verildi (25 Aralık 2026): bölüm 3.7.
 2. ~~Maç~~ Karar verildi (24 Aralık 2026): simülasyon.
 3. ~~Teknoloji~~ Karar verildi (24 Aralık 2026): uygulama ve motor için Expo ve TypeScript. Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4).
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
