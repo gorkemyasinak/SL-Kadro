@@ -11,6 +11,7 @@ Sekiz menajer (insan ya da bot) 2026-27 Süper Lig kadrolarından oyuncu seçere
 | Konu | Öneri | Neden |
 |---|---|---|
 | Konumlandırma | Arkadaşlarla draft turnuvası: aynı çarktan oyuncu kapışıp karşı karşıya oynamak | Tek kişilik "çark çevir, kadro kur, simüle et" oyunları çok ve kolay kopyalanıyor (bölüm 2.1); bizi ayıran çok oyunculu taraf |
+| Modlar | Arkadaş odasında turnuva (4 ya da 8 takım), herkese açık eşleşmede bire bir (rövanşlı iki maç), sonradan bota karşı | Turnuva arkadaş grubuyla en iyi çalışır; bire bir tek rakiple dolduğu için gerçek insanla hızlı eşleşir |
 | Seçim (draft) biçimi | Kulüp çarkı: her turda sana bir kulüp düşer, o kulübün kadrosundan bir oyuncu alırsın | "Kadrolardan seçme" fikrinin en doğal hali; sekiz kişi aynı anda seçer, kimse sıra beklemez |
 | Turnuva | 4'erli iki grup, ardından yarı final ve final; elenenler sıralama maçları oynar | Herkes 5 maç oynar, kimse erken elenip çıkmaz |
 | Maç | 60-90 saniyelik simülasyon, devre arasında tek karar: taktik | Mobilde kısa oturum; online tarafı hafif ve hileye kapalı |
@@ -50,7 +51,7 @@ Sonuçlar: tek kişilik sürüm tek başına ayırt edici değil, bu yüzden ark
 
 ### 3.1 Bir oturum
 
-1. **Giriş.** Mod seç: bota karşı, hızlı online eşleşme ya da arkadaşlarla özel oda (oda kodu).
+1. **Giriş.** Mod seç: arkadaş odası (turnuva), bire bir (herkese açık eşleşme ya da arkadaşa meydan okuma), sonradan bota karşı. Aşağıdaki adımlar turnuvayı anlatır; bire bir için bölüm 3.7.
 2. **Lobi.** Sekiz koltuk dolar. Online'da 30 saniyede dolmayan koltuklara bot oturur, turnuva her zaman başlar.
 3. **Diziliş seçimi.** 4-4-2, 4-3-3, 3-5-2, 4-2-3-1 gibi 5-6 hazır dizilişten biri. Diziliş, hangi mevkiden kaç oyuncu gerektiğini belirler.
 4. **Draft.** 10 turda 11 oyuncu. Yedek yok. Her tur 20 saniye.
@@ -127,9 +128,20 @@ Arkadaşlarla özel oda bence en önemli online özellik: sekiz kişilik rastgel
 - **Süre.** 8 takımlı bir gece yaklaşık 13 dakika: draft 3,5, kadro düzeni yarım, maçlar 9 dakika.
 - **İlk sürümde yok:** seyirci modu.
 
-### 3.7 Geri dönme nedeni
+### 3.7 Bire bir
 
-Karar verildi (25 Aralık 2026). İki kaynak var: arkadaşlar arasındaki rekabetin kaydı ve hızlı eşleşme sonuçlarından doğan sıralama.
+Karar verildi (25 Aralık 2026).
+
+- **Biçim.** İki menajer, rövanşlı iki maç. Toplam skora bakılır, eşitlikte penaltılar. Tek maç şansa fazla açık olduğu için iki maç seçildi.
+- **Draft.** İki menajer de aynı 10 kulübü ters sırayla görür: beşine biri, beşine diğeri önce gelir. Dört büyüklerin ikisinde ilk seçim bir tarafta, ikisinde diğer taraftadır. Tek çift seçim hakkı burada da geçerlidir.
+- **Süre.** Yaklaşık 7 dakika: draft 3,5, kadro düzeni yarım, iki maç 2,5 dakika.
+- **Eşleşme.** Herkese açık eşleşme çıkışta yalnızca bire birdir. Oyuncu tabanı ikiye bölünmesin diye herkese açık turnuva kuyruğu, oyuncu sayısı yettiğinde açılacak. Rakip bulunamazsa bot gelir ve bot olarak etiketlenir.
+- **Arkadaşa meydan okuma.** Bir arkadaşa doğrudan bire bir daveti gönderilebilir; sonuç ikili rekabet kaydına işlenir.
+- **Kademe.** Kademe puanı herkese açık bire bir sonuçlarından gelir.
+
+### 3.8 Geri dönme nedeni
+
+Karar verildi (25 Aralık 2026). İki kaynak var: arkadaşlar arasındaki rekabetin kaydı ve herkese açık bire bir sonuçlarından doğan sıralama.
 
 **Arkadaş tarafı**
 
@@ -138,23 +150,23 @@ Karar verildi (25 Aralık 2026). İki kaynak var: arkadaşlar arasındaki rekabe
 - Davet bildirimi: bir arkadaş oda açtığında bildirim gelir. Başka bildirim varsayılan olarak kapalıdır.
 - Paylaşım: kadro kartı ve ekip tablosu tek dokunuşla paylaşılır.
 
-**Hızlı eşleşme tarafı**
+**Bire bir tarafı**
 
-- Kademe: hızlı eşleşmede turnuvayı kaçıncı bitirdiğine göre puan kazanılır ya da kaybedilir; puan kademeyi belirler. Kademe adlarında lig markaları kullanılmaz.
+- Kademe: herkese açık bire bir eşleşmeyi kazanınca puan kazanılır, kaybedince kaybedilir; puan kademeyi belirler. Kademe adlarında lig markaları kullanılmaz.
 - Genel sıralama: en iyiler listesi, oyuncunun kendi sırası ve arkadaşlarının sırası.
-- Arkadaş odası sonuçları kademe puanını etkilemez; aksi halde arkadaşlar birbirine puan kazandırabilir.
+- Arkadaş odası turnuvaları ve arkadaşa meydan okumalar kademe puanını etkilemez; aksi halde arkadaşlar birbirine puan kazandırabilir.
 - Botlar eşleşmede de bot olarak etiketlenir.
 
 **Ortak**
 
-- Turnuva geçmişi: arkadaş odası ve hızlı eşleşme turnuvalarının hepsi profilde görünür (tarih, sıra, kadro).
+- Geçmiş: arkadaş odası turnuvaları ve bire bir eşleşmelerin hepsi profilde görünür (tarih, sonuç, kadro).
 - Profil istatistikleri: kupalar, en çok seçilen oyuncu, en çok gol atan oyuncu.
 - Rozetler: "Dört büyüksüz şampiyon", "Yalnızca yerlilerle kupa", "Namağlup kupa" gibi kendine zorluk koyduran hedefler.
 - Hesap bağlama: misafir başlanır; kayıtlar kaybolmasın diye sonradan Apple ya da Google hesabına bağlanır.
 
 **Yapılmayacaklar:** enerji ya da can sistemi, kart toplama ve sandık açma, güç satan öğeler.
 
-### 3.8 Arayüz taslağı
+### 3.9 Arayüz taslağı
 
 Yedi ekranlık ilk taslak (ana ekran, lobi, kulüp çarkı, kadro, maç, turnuva, sonuç) tasarım tuvalinde: https://claude.ai/artifact/MWywMvPwv9vbzzCr61VMPP (bağlantı yalnızca hesap sahibine açıktır). Taslaktaki oyuncu güçleri, puanlar ve skorlar örnek değerlerdir.
 
@@ -219,25 +231,62 @@ Süreler kaba tahmindir. Kodu Claude yazdığı için asıl belirleyici, proje s
 | 0. Veri | Kadro verisi (hazır), oyuncu güçlerinin ilk listesi ve proje sahibinin gözden geçirmesi | Sürümlü veri paketi | 1 hafta |
 | 1. Motor | Draft, takım gücü, maç simülasyonu, turnuva, botlar; denge testleri | Telefonda bir bağlantıdan açılan, bota karşı oynanabilir sade prototip | 2-3 hafta |
 | 2. Arkadaş odası | Uygulama ekranları ve sunucu birlikte: oda kodu, davet, 4 ya da 8 takım, bot doldurma, yeniden bağlanma | TestFlight ve Android iç test sürümü; arkadaşlarla baştan sona turnuva | 5-7 hafta |
-| 3. Hızlı eşleşme ve kademe | Açık eşleşme kuyruğu (4 kişi, boş koltuğa bot), kademe puanı, genel sıralama, turnuva geçmişi | Tanımadığın oyuncularla turnuva ve sıralama | 2-3 hafta |
+| 3. Bire bir ve kademe | Herkese açık bire bir eşleşme (rövanşlı iki maç), arkadaşa meydan okuma, kademe puanı, genel sıralama, geçmiş | Tanımadığın oyuncularla bire bir ve sıralama | 2-3 hafta |
 | 4. Tek kişilik modlar | Bota karşı (internetsiz) ve günün çarkı; aynı ekranlar ve motor kullanılır | Bota karşı tam oyun, günlük ortak sıralama | 1-2 hafta |
 | 5. Yayın | Profil, analitik, gelir modeli, mağaza hazırlığı, lisans durumu | Mağaza yayını | 2-3 hafta |
 
-İlk test sürümü yalnızca arkadaş odasını içerir; mağazaya çıkan ilk sürümde hızlı eşleşme de bulunur, çünkü oyunu tek başına indiren biri arkadaşlarını beklemeden oynayabilmelidir (25 Aralık 2026).
+İlk test sürümü yalnızca arkadaş odasını içerir; mağazaya çıkan ilk sürümde herkese açık bire bir eşleşme de bulunur, çünkü oyunu tek başına indiren biri arkadaşlarını beklemeden oynayabilmelidir (25 Aralık 2026).
 
 Sıra 24 Aralık 2026'da değişti: arkadaş odası tek kişilik sürümün önüne alındı (gerekçe bölüm 2.1). Bedeli, ilk test sürümünün sunucuyu da gerektirmesi ve bu yüzden birkaç hafta daha geç gelmesi. Geliştirme sırasında ekranlar yerel botlarla da çalışacağı için bota karşı mod Faz 4'te az ek işle çıkar.
 
 Faz 1 arayüz gerektirmediği için en hızlı öğreten adım: oyunun eğlenceli olup olmadığı, draftın dengeli olup olmadığı orada görülür.
 
-Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıran tek seferlik satın alma, görsel öğeler (stadyum, rozet, kadro kartı temaları). Güç satan öğe olmamalı.
+## 8. Gelir modeli ve maliyetler
 
-## 8. Senden beklenen kararlar
+Karar verildi (25 Aralık 2026). İlk hedef kâr değil, masrafı çıkarmaktır.
+
+**Gelir**
+
+- Reklam: tam ekran reklam yalnızca doğal molalarda gösterilir; turnuvada sonuç ekranından sonra, bire birde her eşleşmenin (iki maçın) sonunda. Draftta ve maçta reklam yoktur. İlk kez oynayan biri ilk oturumunda reklam görmez; iki reklam arasında en az birkaç dakika olur.
+- Reklamsız paket: tek seferlik satın alma. Ev sahibi reklamsızsa odasındaki herkes o turnuvada reklam görmez.
+- Görsel paketler: takım arması, kadro kartı temaları, hazır tepki paketleri.
+- Veri görüldükten sonra değerlendirilecekler: yalnızca görsel ödüllü sezonluk bilet, abonelik.
+- Yapılmayacaklar: oyuncu ya da güç satışı, sandık, enerji sistemi.
+
+**Reklam geliri tahmini.** Türkiye için bulunan tahmin, tam ekran reklamda bin gösterim başına yaklaşık 1,10 dolar; ölçülmüş bir Türkiye verisi değil, bir hesaplama sitesinin ülke grubu tahmini. Kişi başı günde 2 reklam varsayımıyla 1.000 günlük oyuncu ayda yaklaşık 65 dolar, 10.000 günlük oyuncu yaklaşık 650 dolar getirir. Satın alma oranları bilinmiyor; yayından sonra ölçülecek.
+
+**Bir kerelik ve yıllık maliyetler**
+
+| Kalem | Tutar | Not |
+|---|---|---|
+| Apple Developer | Yılda 99 dolar | Test sürümü için gerekli |
+| Google Play | Bir kerelik 25 dolar | |
+| Marka başvurusu | 2.820 TL, tescilde 7.010 TL | 2026 tarifesi; Ekim 2026'da değişiklik yapılmış, ödemeden önce doğrulanmalı |
+| Alan adı | Yılda 10-15 dolar | Tahmin |
+| Avukat görüşmesi | Bilinmiyor | |
+| FIFPRO lisansı | Bilinmiyor | Sorulacak |
+
+**Aylık maliyetler**
+
+| Kalem | Tutar | Not |
+|---|---|---|
+| Sunucu | Küçük ölçekte birkaç dolar ile 25 dolar arası | Tahmin; servis seçilince netleşir |
+| Veri servisi | 29 avro | Yayına yakın gerekir |
+| Expo | Ücretsiz | Ayda 15 iOS ve 15 Android derlemesi; yetmezse 19 dolar |
+
+Yayına yakın aylık masraf kabaca 40-75 dolar. Mağaza payı: Apple yılda 1 milyon doların altında kazananlardan yüzde 15 alır; Google'ın güncel şartı doğrulanmadı.
+
+**Sıralama.** Kapalı test ve ilk haftalar reklamsız ve ücretsizdir. Reklam ve satın almalar avukat görüşmesinden sonra açılır, çünkü gelir başladığı an lisans sorusu ciddileşir. Gelir açılmadan önce vergi kaydı ya da şirket gerekip gerekmediği bir mali müşavire sorulmalıdır.
+
+## 9. Kararlar
 
 1. ~~Draft biçimi~~ Karar verildi (25 Aralık 2026): kulüp çarkı, 11 oyuncu ve 10 tur, tek çift seçim hakkı. Yedek ve oyuncu değişikliği yok.
 7. ~~Arkadaş odası kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.6.
 8. ~~Oyuncu güçleri~~ Karar verildi (25 Aralık 2026): bölüm 5.
 9. ~~Maç kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.4.
-10. ~~Geri dönme nedeni~~ Karar verildi (25 Aralık 2026): bölüm 3.7.
+10. ~~Geri dönme nedeni~~ Karar verildi (25 Aralık 2026): bölüm 3.8.
+11. ~~Bire bir~~ Karar verildi (25 Aralık 2026): bölüm 3.7. Herkese açık eşleşme çıkışta yalnızca bire bir.
+12. ~~Gelir modeli~~ Karar verildi (25 Aralık 2026): bölüm 8.
 2. ~~Maç~~ Karar verildi (24 Aralık 2026): simülasyon.
 3. ~~Teknoloji~~ Karar verildi (24 Aralık 2026): uygulama ve motor için Expo ve TypeScript. Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4).
 4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
@@ -251,4 +300,5 @@ Gelir modeli için başlangıç önerisi: ödüllü reklam, reklamları kaldıra
 - Veri servisi: [sportmonks.com — fiyatlar](https://www.sportmonks.com/football-api/plans-pricing), [sportmonks.com — Süper Lig](https://sportmonks.com/football-api/super-lig-api)
 - Lisans: [fifpro.org — ticari lisans](https://www.fifpro.org/who-we-are/commercial), [fordhamiplj.org](https://fordhamiplj.org/2021/11/11/fifa-how-does-the-most-successful-sports-video-game-obtain-player-i-rights/), [freshfields.com](https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/foul-play-ibrahimovic-and-the-role-of-digital-likeness-in-sports-video-games-102gpgj)
 - 38-0 türü: [mobilegamer.biz — 38-0-0](https://mobilegamer.biz/the-uks-number-one-ios-game-38-0-0-was-built-overnight-by-an-amateur-using-claude-code/), [mobilegamer.biz — 38-0](https://mobilegamer.biz/38-0-is-the-second-amateur-made-football-drafting-game-to-break-into-the-uk-app-store-top-ten/), [38-0.online](https://38-0.online/online), [futbolle.com](https://futbolle.com/38-0)
+- Maliyet ve gelir: [expo.dev — fiyatlar](https://expo.dev/pricing), [Apple — Small Business Program](https://developer.apple.com/app-store/small-business-program/?page=2), [turkpatent.gov.tr — marka ücretleri](https://www.turkpatent.gov.tr/en/trademark-fees), [appadrevenue.com — ülkelere göre reklam fiyatları](https://www.appadrevenue.com/guides/mobile-ad-ecpm-by-country), [Cloudflare — Durable Objects fiyatları](https://developers.cloudflare.com/durable-objects/platform/pricing)
 - Benzer draft modları: [ea.com — FC Mobile Drafts](https://www.ea.com/sports/news/drafts-deep-dive), [ea.com — Madden Draft Champions](https://www.ea.com/en-us/news/madden-nfl-25-draft-champions)
