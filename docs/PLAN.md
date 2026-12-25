@@ -280,18 +280,26 @@ Yayına yakın aylık masraf kabaca 40-75 dolar. Mağaza payı: Apple yılda 1 m
 
 ## 9. Kararlar
 
-1. ~~Draft biçimi~~ Karar verildi (25 Aralık 2026): kulüp çarkı, 11 oyuncu ve 10 tur, tek çift seçim hakkı. Yedek ve oyuncu değişikliği yok.
-7. ~~Arkadaş odası kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.6.
-8. ~~Oyuncu güçleri~~ Karar verildi (25 Aralık 2026): bölüm 5.
-9. ~~Maç kuralları~~ Karar verildi (25 Aralık 2026): bölüm 3.4.
-10. ~~Geri dönme nedeni~~ Karar verildi (25 Aralık 2026): bölüm 3.8.
-11. ~~Bire bir~~ Karar verildi (25 Aralık 2026): bölüm 3.7. Herkese açık eşleşme çıkışta yalnızca bire bir.
-12. ~~Gelir modeli~~ Karar verildi (25 Aralık 2026): bölüm 8.
-2. ~~Maç~~ Karar verildi (24 Aralık 2026): simülasyon.
-3. ~~Teknoloji~~ Karar verildi (24 Aralık 2026): uygulama ve motor için Expo ve TypeScript. Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4).
-4. İsimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak uygun mu?
-5. ~~Kapsam~~ Karar verildi (24 Aralık 2026): önce arkadaş odası; bota karşı ve günün çarkı ardından gelir.
-6. ~~Oyunun adı~~ Karar verildi (24 Aralık 2026): Kadrola. Marka tescili, mağaza adı ve alan adı kontrolü henüz yapılmadı.
+**Açık**
+
+- Gerçek isimler: prototipte gerçek isimlerle ilerleyip lisansı yayın öncesine bırakmak öneriliyor; proje sahibi henüz açıkça onaylamadı.
+- Kadrola adı için marka tescili, mağaza adı ve alan adı kontrolü yapılmadı.
+- Sunucunun nerede çalışacağı Faz 2 başında seçilecek (bölüm 4.1).
+
+**Verilen kararlar**
+
+| Konu | Karar | Tarih | Bölüm |
+|---|---|---|---|
+| Draft | Kulüp çarkı, 11 oyuncu ve 10 tur, tek çift seçim hakkı; yedek yok | 25 Aralık 2026 | 3.2 |
+| Maç | Simülasyon; devre arasında tek karar taktik, oyuncu değişikliği yok | 24-25 Aralık 2026 | 3.4 |
+| Teknoloji | Uygulama ve motor için Expo ve TypeScript | 24 Aralık 2026 | 4 |
+| Kapsam sırası | Önce arkadaş odası, sonra bire bir ve kademe, sonra bota karşı ve günün çarkı | 24-25 Aralık 2026 | 7 |
+| Oyunun adı | Kadrola | 24 Aralık 2026 | |
+| Arkadaş odası kuralları | Sıralama maçları, penaltılar, hazır tepkiler, rövanş | 25 Aralık 2026 | 3.6 |
+| Oyuncu güçleri | Tek güç, 1-5 nokta olarak gösterilir; ilk liste Claude'dan, gözden geçirme proje sahibinden | 25 Aralık 2026 | 5 |
+| Bire bir | Rövanşlı iki maç; herkese açık eşleşme çıkışta yalnızca bire bir | 25 Aralık 2026 | 3.7 |
+| Geri dönme nedeni | Ekip kayıtları ve bire bir kademesi | 25 Aralık 2026 | 3.8 |
+| Gelir modeli | Mola reklamı, reklamsız paket, görsel paketler; güç satışı yok | 25 Aralık 2026 | 8 |
 
 ## Kaynaklar
 
